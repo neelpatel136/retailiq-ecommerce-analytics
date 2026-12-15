@@ -1,0 +1,2 @@
+uv 0.13.15 for Windows x64, published by Astral. Source https://pypi.org/project/uv/0.13.15/ . The included executable uses its own MIT or Apache-2.0 license. SHA-256 follows.
+45c687af6312f73abf226c5ac9f5cb982511106ffd129e1116126db670feb607  uv.exe

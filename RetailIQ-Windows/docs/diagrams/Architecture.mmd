@@ -1,0 +1,8 @@
+flowchart TD
+  n0["Olist CSV"] --> n1["Python ETL"]
+  n1["Python ETL"] --> n2["Parquet"]
+  n2["Parquet"] --> n3["PostgreSQL"]
+  n2["Parquet"] --> n4["Streamlit"]
+  n2["Parquet"] --> n5["Models"]
+  n2["Parquet"] --> n6["Excel"]
+  n2["Parquet"] --> n7["Power BI CSV"]

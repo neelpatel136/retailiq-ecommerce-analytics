@@ -1,0 +1,3201 @@
+customer_id,customer_unique_id,customer_zip_code_prefix,customer_city,customer_state
+c0,b296,10000,Sao Paulo,SP
+c1,b1836,10001,Salvador,BA
+c2,b595,10002,Rio de Janeiro,RJ
+c3,b220,10002,Rio de Janeiro,RJ
+c4,b764,10002,Rio de Janeiro,RJ
+c5,b1922,10003,Curitiba,PR
+c6,b1072,10002,Rio de Janeiro,RJ
+c7,b1432,10003,Curitiba,PR
+c8,b1728,10000,Sao Paulo,SP
+c9,b1697,10003,Curitiba,PR
+c10,b1293,10003,Curitiba,PR
+c11,b1599,10000,Sao Paulo,SP
+c12,b1447,10000,Sao Paulo,SP
+c13,b97,10003,Curitiba,PR
+c14,b677,10002,Rio de Janeiro,RJ
+c15,b198,10002,Rio de Janeiro,RJ
+c16,b1273,10000,Sao Paulo,SP
+c17,b224,10002,Rio de Janeiro,RJ
+c18,b707,10003,Curitiba,PR
+c19,b1545,10003,Curitiba,PR
+c20,b570,10003,Curitiba,PR
+c21,b1452,10003,Curitiba,PR
+c22,b1437,10002,Rio de Janeiro,RJ
+c23,b1775,10001,Salvador,BA
+c24,b570,10000,Sao Paulo,SP
+c25,b1618,10001,Salvador,BA
+c26,b1498,10003,Curitiba,PR
+c27,b523,10000,Sao Paulo,SP
+c28,b989,10002,Rio de Janeiro,RJ
+c29,b1347,10002,Rio de Janeiro,RJ
+c30,b417,10001,Salvador,BA
+c31,b24,10002,Rio de Janeiro,RJ
+c32,b1876,10001,Salvador,BA
+c33,b1944,10002,Rio de Janeiro,RJ
+c34,b1499,10003,Curitiba,PR
+c35,b261,10001,Salvador,BA
+c36,b1338,10000,Sao Paulo,SP
+c37,b1358,10003,Curitiba,PR
+c38,b524,10000,Sao Paulo,SP
+c39,b435,10002,Rio de Janeiro,RJ
+c40,b191,10000,Sao Paulo,SP
+c41,b390,10003,Curitiba,PR
+c42,b1035,10002,Rio de Janeiro,RJ
+c43,b414,10002,Rio de Janeiro,RJ
+c44,b1581,10000,Sao Paulo,SP
+c45,b628,10002,Rio de Janeiro,RJ
+c46,b1854,10000,Sao Paulo,SP
+c47,b1880,10002,Rio de Janeiro,RJ
+c48,b1635,10000,Sao Paulo,SP
+c49,b517,10000,Sao Paulo,SP
+c50,b801,10003,Curitiba,PR
+c51,b1308,10000,Sao Paulo,SP
+c52,b1453,10001,Salvador,BA
+c53,b1960,10000,Sao Paulo,SP
+c54,b415,10000,Sao Paulo,SP
+c55,b672,10001,Salvador,BA
+c56,b1321,10003,Curitiba,PR
+c57,b502,10003,Curitiba,PR
+c58,b1033,10002,Rio de Janeiro,RJ
+c59,b992,10002,Rio de Janeiro,RJ
+c60,b175,10003,Curitiba,PR
+c61,b1577,10001,Salvador,BA
+c62,b468,10003,Curitiba,PR
+c63,b1813,10003,Curitiba,PR
+c64,b10,10003,Curitiba,PR
+c65,b845,10003,Curitiba,PR
+c66,b230,10000,Sao Paulo,SP
+c67,b1260,10001,Salvador,BA
+c68,b1637,10003,Curitiba,PR
+c69,b941,10000,Sao Paulo,SP
+c70,b113,10000,Sao Paulo,SP
+c71,b1395,10002,Rio de Janeiro,RJ
+c72,b1014,10003,Curitiba,PR
+c73,b1228,10001,Salvador,BA
+c74,b1606,10002,Rio de Janeiro,RJ
+c75,b1194,10001,Salvador,BA
+c76,b1563,10001,Salvador,BA
+c77,b284,10003,Curitiba,PR
+c78,b721,10001,Salvador,BA
+c79,b1414,10002,Rio de Janeiro,RJ
+c80,b58,10003,Curitiba,PR
+c81,b1752,10002,Rio de Janeiro,RJ
+c82,b1464,10003,Curitiba,PR
+c83,b1813,10003,Curitiba,PR
+c84,b1611,10002,Rio de Janeiro,RJ
+c85,b221,10001,Salvador,BA
+c86,b772,10000,Sao Paulo,SP
+c87,b1882,10002,Rio de Janeiro,RJ
+c88,b726,10003,Curitiba,PR
+c89,b959,10002,Rio de Janeiro,RJ
+c90,b632,10003,Curitiba,PR
+c91,b1544,10000,Sao Paulo,SP
+c92,b1763,10000,Sao Paulo,SP
+c93,b17,10002,Rio de Janeiro,RJ
+c94,b927,10001,Salvador,BA
+c95,b213,10003,Curitiba,PR
+c96,b795,10002,Rio de Janeiro,RJ
+c97,b1842,10000,Sao Paulo,SP
+c98,b470,10000,Sao Paulo,SP
+c99,b1512,10003,Curitiba,PR
+c100,b1272,10002,Rio de Janeiro,RJ
+c101,b198,10003,Curitiba,PR
+c102,b209,10003,Curitiba,PR
+c103,b1209,10002,Rio de Janeiro,RJ
+c104,b431,10000,Sao Paulo,SP
+c105,b658,10001,Salvador,BA
+c106,b91,10001,Salvador,BA
+c107,b259,10002,Rio de Janeiro,RJ
+c108,b981,10002,Rio de Janeiro,RJ
+c109,b1070,10001,Salvador,BA
+c110,b39,10001,Salvador,BA
+c111,b1945,10000,Sao Paulo,SP
+c112,b771,10003,Curitiba,PR
+c113,b1033,10003,Curitiba,PR
+c114,b1178,10000,Sao Paulo,SP
+c115,b492,10003,Curitiba,PR
+c116,b1489,10002,Rio de Janeiro,RJ
+c117,b546,10001,Salvador,BA
+c118,b1503,10000,Sao Paulo,SP
+c119,b1881,10003,Curitiba,PR
+c120,b1016,10002,Rio de Janeiro,RJ
+c121,b1745,10003,Curitiba,PR
+c122,b748,10001,Salvador,BA
+c123,b155,10002,Rio de Janeiro,RJ
+c124,b1639,10003,Curitiba,PR
+c125,b744,10002,Rio de Janeiro,RJ
+c126,b1392,10003,Curitiba,PR
+c127,b1658,10003,Curitiba,PR
+c128,b450,10001,Salvador,BA
+c129,b1779,10003,Curitiba,PR
+c130,b1238,10001,Salvador,BA
+c131,b341,10000,Sao Paulo,SP
+c132,b983,10000,Sao Paulo,SP
+c133,b158,10001,Salvador,BA
+c134,b1771,10002,Rio de Janeiro,RJ
+c135,b1233,10001,Salvador,BA
+c136,b1856,10003,Curitiba,PR
+c137,b935,10003,Curitiba,PR
+c138,b1108,10002,Rio de Janeiro,RJ
+c139,b862,10002,Rio de Janeiro,RJ
+c140,b1147,10000,Sao Paulo,SP
+c141,b724,10002,Rio de Janeiro,RJ
+c142,b1649,10000,Sao Paulo,SP
+c143,b404,10000,Sao Paulo,SP
+c144,b627,10003,Curitiba,PR
+c145,b1249,10002,Rio de Janeiro,RJ
+c146,b176,10001,Salvador,BA
+c147,b1256,10001,Salvador,BA
+c148,b1653,10002,Rio de Janeiro,RJ
+c149,b884,10000,Sao Paulo,SP
+c150,b1012,10002,Rio de Janeiro,RJ
+c151,b1563,10000,Sao Paulo,SP
+c152,b758,10002,Rio de Janeiro,RJ
+c153,b1457,10000,Sao Paulo,SP
+c154,b802,10003,Curitiba,PR
+c155,b558,10000,Sao Paulo,SP
+c156,b761,10002,Rio de Janeiro,RJ
+c157,b827,10003,Curitiba,PR
+c158,b1424,10001,Salvador,BA
+c159,b1604,10003,Curitiba,PR
+c160,b1458,10001,Salvador,BA
+c161,b1718,10001,Salvador,BA
+c162,b1293,10002,Rio de Janeiro,RJ
+c163,b701,10001,Salvador,BA
+c164,b1407,10001,Salvador,BA
+c165,b1929,10002,Rio de Janeiro,RJ
+c166,b1572,10002,Rio de Janeiro,RJ
+c167,b634,10002,Rio de Janeiro,RJ
+c168,b1136,10000,Sao Paulo,SP
+c169,b1503,10001,Salvador,BA
+c170,b557,10001,Salvador,BA
+c171,b1266,10000,Sao Paulo,SP
+c172,b404,10002,Rio de Janeiro,RJ
+c173,b317,10002,Rio de Janeiro,RJ
+c174,b294,10000,Sao Paulo,SP
+c175,b413,10003,Curitiba,PR
+c176,b270,10000,Sao Paulo,SP
+c177,b1053,10000,Sao Paulo,SP
+c178,b955,10001,Salvador,BA
+c179,b1687,10003,Curitiba,PR
+c180,b963,10003,Curitiba,PR
+c181,b1462,10001,Salvador,BA
+c182,b1258,10000,Sao Paulo,SP
+c183,b1202,10003,Curitiba,PR
+c184,b708,10003,Curitiba,PR
+c185,b537,10001,Salvador,BA
+c186,b1800,10000,Sao Paulo,SP
+c187,b1381,10001,Salvador,BA
+c188,b21,10002,Rio de Janeiro,RJ
+c189,b715,10002,Rio de Janeiro,RJ
+c190,b1455,10003,Curitiba,PR
+c191,b121,10003,Curitiba,PR
+c192,b1362,10000,Sao Paulo,SP
+c193,b1300,10000,Sao Paulo,SP
+c194,b831,10000,Sao Paulo,SP
+c195,b880,10003,Curitiba,PR
+c196,b1428,10002,Rio de Janeiro,RJ
+c197,b1287,10000,Sao Paulo,SP
+c198,b766,10003,Curitiba,PR
+c199,b228,10003,Curitiba,PR
+c200,b805,10000,Sao Paulo,SP
+c201,b333,10002,Rio de Janeiro,RJ
+c202,b1444,10001,Salvador,BA
+c203,b729,10003,Curitiba,PR
+c204,b1936,10003,Curitiba,PR
+c205,b1089,10000,Sao Paulo,SP
+c206,b606,10000,Sao Paulo,SP
+c207,b386,10001,Salvador,BA
+c208,b147,10001,Salvador,BA
+c209,b575,10003,Curitiba,PR
+c210,b1498,10002,Rio de Janeiro,RJ
+c211,b1730,10003,Curitiba,PR
+c212,b832,10000,Sao Paulo,SP
+c213,b146,10001,Salvador,BA
+c214,b1009,10000,Sao Paulo,SP
+c215,b138,10003,Curitiba,PR
+c216,b1434,10001,Salvador,BA
+c217,b1314,10000,Sao Paulo,SP
+c218,b546,10000,Sao Paulo,SP
+c219,b368,10000,Sao Paulo,SP
+c220,b385,10003,Curitiba,PR
+c221,b1282,10000,Sao Paulo,SP
+c222,b571,10003,Curitiba,PR
+c223,b1848,10002,Rio de Janeiro,RJ
+c224,b1556,10002,Rio de Janeiro,RJ
+c225,b1657,10000,Sao Paulo,SP
+c226,b1725,10001,Salvador,BA
+c227,b1726,10000,Sao Paulo,SP
+c228,b991,10001,Salvador,BA
+c229,b165,10003,Curitiba,PR
+c230,b1050,10003,Curitiba,PR
+c231,b1714,10002,Rio de Janeiro,RJ
+c232,b602,10001,Salvador,BA
+c233,b296,10003,Curitiba,PR
+c234,b1225,10001,Salvador,BA
+c235,b332,10003,Curitiba,PR
+c236,b337,10003,Curitiba,PR
+c237,b1988,10003,Curitiba,PR
+c238,b842,10001,Salvador,BA
+c239,b423,10000,Sao Paulo,SP
+c240,b700,10000,Sao Paulo,SP
+c241,b1503,10000,Sao Paulo,SP
+c242,b30,10000,Sao Paulo,SP
+c243,b717,10001,Salvador,BA
+c244,b100,10002,Rio de Janeiro,RJ
+c245,b1673,10000,Sao Paulo,SP
+c246,b1552,10000,Sao Paulo,SP
+c247,b1586,10003,Curitiba,PR
+c248,b751,10003,Curitiba,PR
+c249,b1981,10001,Salvador,BA
+c250,b1045,10002,Rio de Janeiro,RJ
+c251,b1424,10001,Salvador,BA
+c252,b259,10002,Rio de Janeiro,RJ
+c253,b1014,10000,Sao Paulo,SP
+c254,b1775,10002,Rio de Janeiro,RJ
+c255,b981,10002,Rio de Janeiro,RJ
+c256,b627,10000,Sao Paulo,SP
+c257,b1071,10000,Sao Paulo,SP
+c258,b1882,10002,Rio de Janeiro,RJ
+c259,b1564,10003,Curitiba,PR
+c260,b1977,10001,Salvador,BA
+c261,b787,10000,Sao Paulo,SP
+c262,b892,10001,Salvador,BA
+c263,b402,10003,Curitiba,PR
+c264,b301,10001,Salvador,BA
+c265,b1403,10001,Salvador,BA
+c266,b169,10001,Salvador,BA
+c267,b812,10002,Rio de Janeiro,RJ
+c268,b72,10003,Curitiba,PR
+c269,b1050,10002,Rio de Janeiro,RJ
+c270,b592,10001,Salvador,BA
+c271,b1170,10002,Rio de Janeiro,RJ
+c272,b1846,10003,Curitiba,PR
+c273,b891,10001,Salvador,BA
+c274,b1579,10000,Sao Paulo,SP
+c275,b892,10002,Rio de Janeiro,RJ
+c276,b1859,10000,Sao Paulo,SP
+c277,b1509,10001,Salvador,BA
+c278,b1757,10001,Salvador,BA
+c279,b210,10003,Curitiba,PR
+c280,b271,10000,Sao Paulo,SP
+c281,b59,10002,Rio de Janeiro,RJ
+c282,b178,10001,Salvador,BA
+c283,b1926,10000,Sao Paulo,SP
+c284,b666,10002,Rio de Janeiro,RJ
+c285,b1726,10000,Sao Paulo,SP
+c286,b59,10001,Salvador,BA
+c287,b1712,10002,Rio de Janeiro,RJ
+c288,b1815,10001,Salvador,BA
+c289,b825,10001,Salvador,BA
+c290,b834,10003,Curitiba,PR
+c291,b633,10002,Rio de Janeiro,RJ
+c292,b190,10002,Rio de Janeiro,RJ
+c293,b1814,10001,Salvador,BA
+c294,b854,10002,Rio de Janeiro,RJ
+c295,b718,10002,Rio de Janeiro,RJ
+c296,b1591,10003,Curitiba,PR
+c297,b1101,10003,Curitiba,PR
+c298,b1110,10002,Rio de Janeiro,RJ
+c299,b38,10003,Curitiba,PR
+c300,b74,10001,Salvador,BA
+c301,b476,10000,Sao Paulo,SP
+c302,b644,10002,Rio de Janeiro,RJ
+c303,b828,10000,Sao Paulo,SP
+c304,b656,10002,Rio de Janeiro,RJ
+c305,b1017,10003,Curitiba,PR
+c306,b1883,10001,Salvador,BA
+c307,b1835,10001,Salvador,BA
+c308,b1336,10000,Sao Paulo,SP
+c309,b1781,10001,Salvador,BA
+c310,b731,10003,Curitiba,PR
+c311,b934,10001,Salvador,BA
+c312,b1548,10003,Curitiba,PR
+c313,b23,10003,Curitiba,PR
+c314,b1924,10002,Rio de Janeiro,RJ
+c315,b201,10003,Curitiba,PR
+c316,b97,10001,Salvador,BA
+c317,b669,10001,Salvador,BA
+c318,b473,10001,Salvador,BA
+c319,b1855,10002,Rio de Janeiro,RJ
+c320,b847,10001,Salvador,BA
+c321,b737,10001,Salvador,BA
+c322,b678,10002,Rio de Janeiro,RJ
+c323,b1187,10001,Salvador,BA
+c324,b1882,10003,Curitiba,PR
+c325,b53,10002,Rio de Janeiro,RJ
+c326,b627,10003,Curitiba,PR
+c327,b1071,10002,Rio de Janeiro,RJ
+c328,b522,10000,Sao Paulo,SP
+c329,b283,10002,Rio de Janeiro,RJ
+c330,b1583,10002,Rio de Janeiro,RJ
+c331,b1262,10003,Curitiba,PR
+c332,b471,10000,Sao Paulo,SP
+c333,b699,10003,Curitiba,PR
+c334,b1053,10002,Rio de Janeiro,RJ
+c335,b134,10002,Rio de Janeiro,RJ
+c336,b746,10000,Sao Paulo,SP
+c337,b1199,10001,Salvador,BA
+c338,b1246,10002,Rio de Janeiro,RJ
+c339,b1209,10001,Salvador,BA
+c340,b647,10001,Salvador,BA
+c341,b331,10000,Sao Paulo,SP
+c342,b1661,10003,Curitiba,PR
+c343,b1887,10002,Rio de Janeiro,RJ
+c344,b1677,10000,Sao Paulo,SP
+c345,b734,10003,Curitiba,PR
+c346,b1263,10001,Salvador,BA
+c347,b1702,10002,Rio de Janeiro,RJ
+c348,b1855,10002,Rio de Janeiro,RJ
+c349,b635,10002,Rio de Janeiro,RJ
+c350,b1573,10002,Rio de Janeiro,RJ
+c351,b527,10000,Sao Paulo,SP
+c352,b1073,10003,Curitiba,PR
+c353,b1791,10003,Curitiba,PR
+c354,b921,10001,Salvador,BA
+c355,b1376,10001,Salvador,BA
+c356,b1875,10003,Curitiba,PR
+c357,b1338,10001,Salvador,BA
+c358,b1808,10000,Sao Paulo,SP
+c359,b1070,10003,Curitiba,PR
+c360,b454,10001,Salvador,BA
+c361,b1870,10000,Sao Paulo,SP
+c362,b1108,10002,Rio de Janeiro,RJ
+c363,b112,10000,Sao Paulo,SP
+c364,b1247,10001,Salvador,BA
+c365,b1801,10003,Curitiba,PR
+c366,b1643,10002,Rio de Janeiro,RJ
+c367,b1682,10003,Curitiba,PR
+c368,b568,10003,Curitiba,PR
+c369,b1956,10003,Curitiba,PR
+c370,b1899,10001,Salvador,BA
+c371,b204,10001,Salvador,BA
+c372,b1126,10002,Rio de Janeiro,RJ
+c373,b215,10000,Sao Paulo,SP
+c374,b585,10003,Curitiba,PR
+c375,b183,10002,Rio de Janeiro,RJ
+c376,b619,10001,Salvador,BA
+c377,b1324,10002,Rio de Janeiro,RJ
+c378,b1378,10002,Rio de Janeiro,RJ
+c379,b1329,10001,Salvador,BA
+c380,b784,10002,Rio de Janeiro,RJ
+c381,b1755,10000,Sao Paulo,SP
+c382,b1299,10000,Sao Paulo,SP
+c383,b1529,10003,Curitiba,PR
+c384,b1794,10003,Curitiba,PR
+c385,b695,10001,Salvador,BA
+c386,b908,10002,Rio de Janeiro,RJ
+c387,b75,10001,Salvador,BA
+c388,b1199,10002,Rio de Janeiro,RJ
+c389,b452,10000,Sao Paulo,SP
+c390,b750,10000,Sao Paulo,SP
+c391,b814,10003,Curitiba,PR
+c392,b719,10001,Salvador,BA
+c393,b497,10001,Salvador,BA
+c394,b1180,10003,Curitiba,PR
+c395,b1782,10002,Rio de Janeiro,RJ
+c396,b1871,10001,Salvador,BA
+c397,b1467,10000,Sao Paulo,SP
+c398,b1134,10000,Sao Paulo,SP
+c399,b1947,10001,Salvador,BA
+c400,b202,10002,Rio de Janeiro,RJ
+c401,b642,10001,Salvador,BA
+c402,b586,10002,Rio de Janeiro,RJ
+c403,b1724,10000,Sao Paulo,SP
+c404,b969,10003,Curitiba,PR
+c405,b9,10002,Rio de Janeiro,RJ
+c406,b1263,10002,Rio de Janeiro,RJ
+c407,b861,10000,Sao Paulo,SP
+c408,b1612,10000,Sao Paulo,SP
+c409,b1325,10001,Salvador,BA
+c410,b1270,10001,Salvador,BA
+c411,b678,10002,Rio de Janeiro,RJ
+c412,b1933,10001,Salvador,BA
+c413,b528,10001,Salvador,BA
+c414,b45,10003,Curitiba,PR
+c415,b135,10003,Curitiba,PR
+c416,b303,10002,Rio de Janeiro,RJ
+c417,b1337,10003,Curitiba,PR
+c418,b1656,10000,Sao Paulo,SP
+c419,b459,10001,Salvador,BA
+c420,b1898,10002,Rio de Janeiro,RJ
+c421,b621,10001,Salvador,BA
+c422,b1372,10000,Sao Paulo,SP
+c423,b1202,10001,Salvador,BA
+c424,b363,10002,Rio de Janeiro,RJ
+c425,b1711,10002,Rio de Janeiro,RJ
+c426,b1064,10000,Sao Paulo,SP
+c427,b840,10000,Sao Paulo,SP
+c428,b561,10000,Sao Paulo,SP
+c429,b726,10003,Curitiba,PR
+c430,b58,10000,Sao Paulo,SP
+c431,b307,10001,Salvador,BA
+c432,b1466,10003,Curitiba,PR
+c433,b1962,10003,Curitiba,PR
+c434,b718,10000,Sao Paulo,SP
+c435,b379,10001,Salvador,BA
+c436,b1787,10002,Rio de Janeiro,RJ
+c437,b1538,10000,Sao Paulo,SP
+c438,b949,10003,Curitiba,PR
+c439,b588,10000,Sao Paulo,SP
+c440,b84,10001,Salvador,BA
+c441,b1301,10000,Sao Paulo,SP
+c442,b1465,10000,Sao Paulo,SP
+c443,b1226,10001,Salvador,BA
+c444,b405,10000,Sao Paulo,SP
+c445,b36,10001,Salvador,BA
+c446,b1573,10003,Curitiba,PR
+c447,b177,10000,Sao Paulo,SP
+c448,b638,10001,Salvador,BA
+c449,b952,10000,Sao Paulo,SP
+c450,b204,10003,Curitiba,PR
+c451,b1346,10002,Rio de Janeiro,RJ
+c452,b55,10001,Salvador,BA
+c453,b1145,10000,Sao Paulo,SP
+c454,b1759,10003,Curitiba,PR
+c455,b550,10000,Sao Paulo,SP
+c456,b471,10002,Rio de Janeiro,RJ
+c457,b1733,10000,Sao Paulo,SP
+c458,b936,10001,Salvador,BA
+c459,b20,10002,Rio de Janeiro,RJ
+c460,b651,10003,Curitiba,PR
+c461,b1390,10003,Curitiba,PR
+c462,b751,10001,Salvador,BA
+c463,b1718,10003,Curitiba,PR
+c464,b1331,10001,Salvador,BA
+c465,b1435,10001,Salvador,BA
+c466,b194,10000,Sao Paulo,SP
+c467,b1659,10000,Sao Paulo,SP
+c468,b627,10000,Sao Paulo,SP
+c469,b330,10002,Rio de Janeiro,RJ
+c470,b1275,10002,Rio de Janeiro,RJ
+c471,b832,10001,Salvador,BA
+c472,b288,10002,Rio de Janeiro,RJ
+c473,b435,10000,Sao Paulo,SP
+c474,b1581,10000,Sao Paulo,SP
+c475,b1271,10003,Curitiba,PR
+c476,b1110,10001,Salvador,BA
+c477,b1373,10003,Curitiba,PR
+c478,b852,10000,Sao Paulo,SP
+c479,b875,10001,Salvador,BA
+c480,b901,10000,Sao Paulo,SP
+c481,b913,10000,Sao Paulo,SP
+c482,b1395,10003,Curitiba,PR
+c483,b1473,10003,Curitiba,PR
+c484,b1731,10003,Curitiba,PR
+c485,b1014,10000,Sao Paulo,SP
+c486,b762,10001,Salvador,BA
+c487,b622,10003,Curitiba,PR
+c488,b1099,10003,Curitiba,PR
+c489,b58,10001,Salvador,BA
+c490,b1335,10002,Rio de Janeiro,RJ
+c491,b1895,10001,Salvador,BA
+c492,b1562,10003,Curitiba,PR
+c493,b1626,10001,Salvador,BA
+c494,b348,10001,Salvador,BA
+c495,b1116,10000,Sao Paulo,SP
+c496,b1885,10002,Rio de Janeiro,RJ
+c497,b1294,10002,Rio de Janeiro,RJ
+c498,b18,10002,Rio de Janeiro,RJ
+c499,b1499,10003,Curitiba,PR
+c500,b401,10002,Rio de Janeiro,RJ
+c501,b617,10003,Curitiba,PR
+c502,b1977,10003,Curitiba,PR
+c503,b1554,10002,Rio de Janeiro,RJ
+c504,b1917,10002,Rio de Janeiro,RJ
+c505,b75,10002,Rio de Janeiro,RJ
+c506,b137,10002,Rio de Janeiro,RJ
+c507,b245,10003,Curitiba,PR
+c508,b769,10002,Rio de Janeiro,RJ
+c509,b1698,10001,Salvador,BA
+c510,b491,10000,Sao Paulo,SP
+c511,b1835,10002,Rio de Janeiro,RJ
+c512,b175,10003,Curitiba,PR
+c513,b288,10003,Curitiba,PR
+c514,b1129,10002,Rio de Janeiro,RJ
+c515,b915,10001,Salvador,BA
+c516,b932,10000,Sao Paulo,SP
+c517,b588,10000,Sao Paulo,SP
+c518,b316,10002,Rio de Janeiro,RJ
+c519,b348,10000,Sao Paulo,SP
+c520,b748,10001,Salvador,BA
+c521,b1270,10002,Rio de Janeiro,RJ
+c522,b185,10002,Rio de Janeiro,RJ
+c523,b983,10002,Rio de Janeiro,RJ
+c524,b1306,10002,Rio de Janeiro,RJ
+c525,b895,10000,Sao Paulo,SP
+c526,b1367,10003,Curitiba,PR
+c527,b1204,10002,Rio de Janeiro,RJ
+c528,b1178,10000,Sao Paulo,SP
+c529,b1067,10002,Rio de Janeiro,RJ
+c530,b1731,10002,Rio de Janeiro,RJ
+c531,b65,10003,Curitiba,PR
+c532,b1249,10000,Sao Paulo,SP
+c533,b1416,10001,Salvador,BA
+c534,b191,10002,Rio de Janeiro,RJ
+c535,b295,10000,Sao Paulo,SP
+c536,b874,10003,Curitiba,PR
+c537,b1860,10003,Curitiba,PR
+c538,b531,10002,Rio de Janeiro,RJ
+c539,b1382,10002,Rio de Janeiro,RJ
+c540,b1630,10001,Salvador,BA
+c541,b697,10002,Rio de Janeiro,RJ
+c542,b1110,10001,Salvador,BA
+c543,b1565,10000,Sao Paulo,SP
+c544,b162,10002,Rio de Janeiro,RJ
+c545,b290,10003,Curitiba,PR
+c546,b1595,10001,Salvador,BA
+c547,b1366,10000,Sao Paulo,SP
+c548,b921,10002,Rio de Janeiro,RJ
+c549,b601,10002,Rio de Janeiro,RJ
+c550,b1499,10000,Sao Paulo,SP
+c551,b998,10002,Rio de Janeiro,RJ
+c552,b1172,10003,Curitiba,PR
+c553,b474,10002,Rio de Janeiro,RJ
+c554,b849,10000,Sao Paulo,SP
+c555,b1707,10000,Sao Paulo,SP
+c556,b244,10001,Salvador,BA
+c557,b38,10000,Sao Paulo,SP
+c558,b411,10003,Curitiba,PR
+c559,b1342,10002,Rio de Janeiro,RJ
+c560,b1569,10000,Sao Paulo,SP
+c561,b1481,10003,Curitiba,PR
+c562,b1892,10000,Sao Paulo,SP
+c563,b200,10003,Curitiba,PR
+c564,b1215,10000,Sao Paulo,SP
+c565,b1452,10001,Salvador,BA
+c566,b1510,10002,Rio de Janeiro,RJ
+c567,b1904,10000,Sao Paulo,SP
+c568,b1797,10002,Rio de Janeiro,RJ
+c569,b762,10001,Salvador,BA
+c570,b1378,10003,Curitiba,PR
+c571,b612,10000,Sao Paulo,SP
+c572,b1362,10001,Salvador,BA
+c573,b681,10002,Rio de Janeiro,RJ
+c574,b100,10003,Curitiba,PR
+c575,b1827,10002,Rio de Janeiro,RJ
+c576,b747,10001,Salvador,BA
+c577,b1398,10001,Salvador,BA
+c578,b45,10001,Salvador,BA
+c579,b201,10002,Rio de Janeiro,RJ
+c580,b997,10003,Curitiba,PR
+c581,b789,10001,Salvador,BA
+c582,b1040,10002,Rio de Janeiro,RJ
+c583,b1474,10000,Sao Paulo,SP
+c584,b306,10001,Salvador,BA
+c585,b767,10003,Curitiba,PR
+c586,b936,10002,Rio de Janeiro,RJ
+c587,b525,10002,Rio de Janeiro,RJ
+c588,b1217,10000,Sao Paulo,SP
+c589,b1676,10001,Salvador,BA
+c590,b1798,10000,Sao Paulo,SP
+c591,b1134,10001,Salvador,BA
+c592,b299,10002,Rio de Janeiro,RJ
+c593,b1243,10002,Rio de Janeiro,RJ
+c594,b24,10003,Curitiba,PR
+c595,b225,10002,Rio de Janeiro,RJ
+c596,b761,10002,Rio de Janeiro,RJ
+c597,b1128,10000,Sao Paulo,SP
+c598,b974,10003,Curitiba,PR
+c599,b1369,10001,Salvador,BA
+c600,b1424,10002,Rio de Janeiro,RJ
+c601,b255,10001,Salvador,BA
+c602,b1336,10003,Curitiba,PR
+c603,b543,10001,Salvador,BA
+c604,b1718,10002,Rio de Janeiro,RJ
+c605,b594,10000,Sao Paulo,SP
+c606,b1435,10000,Sao Paulo,SP
+c607,b1656,10003,Curitiba,PR
+c608,b1681,10001,Salvador,BA
+c609,b1690,10001,Salvador,BA
+c610,b200,10003,Curitiba,PR
+c611,b1029,10000,Sao Paulo,SP
+c612,b1454,10002,Rio de Janeiro,RJ
+c613,b49,10000,Sao Paulo,SP
+c614,b1906,10001,Salvador,BA
+c615,b770,10002,Rio de Janeiro,RJ
+c616,b1876,10001,Salvador,BA
+c617,b1306,10001,Salvador,BA
+c618,b904,10001,Salvador,BA
+c619,b216,10001,Salvador,BA
+c620,b479,10000,Sao Paulo,SP
+c621,b245,10001,Salvador,BA
+c622,b76,10003,Curitiba,PR
+c623,b993,10000,Sao Paulo,SP
+c624,b1971,10001,Salvador,BA
+c625,b16,10003,Curitiba,PR
+c626,b725,10003,Curitiba,PR
+c627,b1587,10001,Salvador,BA
+c628,b1775,10000,Sao Paulo,SP
+c629,b1186,10000,Sao Paulo,SP
+c630,b795,10002,Rio de Janeiro,RJ
+c631,b1031,10003,Curitiba,PR
+c632,b844,10002,Rio de Janeiro,RJ
+c633,b788,10000,Sao Paulo,SP
+c634,b1381,10003,Curitiba,PR
+c635,b444,10002,Rio de Janeiro,RJ
+c636,b1653,10003,Curitiba,PR
+c637,b44,10002,Rio de Janeiro,RJ
+c638,b68,10000,Sao Paulo,SP
+c639,b1700,10002,Rio de Janeiro,RJ
+c640,b1019,10003,Curitiba,PR
+c641,b631,10000,Sao Paulo,SP
+c642,b1576,10002,Rio de Janeiro,RJ
+c643,b1156,10002,Rio de Janeiro,RJ
+c644,b707,10002,Rio de Janeiro,RJ
+c645,b35,10003,Curitiba,PR
+c646,b950,10003,Curitiba,PR
+c647,b1059,10001,Salvador,BA
+c648,b510,10000,Sao Paulo,SP
+c649,b855,10001,Salvador,BA
+c650,b207,10003,Curitiba,PR
+c651,b164,10001,Salvador,BA
+c652,b421,10003,Curitiba,PR
+c653,b1085,10003,Curitiba,PR
+c654,b1746,10003,Curitiba,PR
+c655,b1703,10000,Sao Paulo,SP
+c656,b1921,10000,Sao Paulo,SP
+c657,b1456,10000,Sao Paulo,SP
+c658,b1615,10003,Curitiba,PR
+c659,b774,10002,Rio de Janeiro,RJ
+c660,b732,10001,Salvador,BA
+c661,b1436,10000,Sao Paulo,SP
+c662,b252,10000,Sao Paulo,SP
+c663,b1287,10000,Sao Paulo,SP
+c664,b1300,10002,Rio de Janeiro,RJ
+c665,b1174,10000,Sao Paulo,SP
+c666,b1331,10000,Sao Paulo,SP
+c667,b902,10000,Sao Paulo,SP
+c668,b1326,10003,Curitiba,PR
+c669,b256,10001,Salvador,BA
+c670,b1142,10002,Rio de Janeiro,RJ
+c671,b766,10003,Curitiba,PR
+c672,b916,10003,Curitiba,PR
+c673,b1597,10002,Rio de Janeiro,RJ
+c674,b1740,10001,Salvador,BA
+c675,b1330,10002,Rio de Janeiro,RJ
+c676,b649,10001,Salvador,BA
+c677,b1593,10000,Sao Paulo,SP
+c678,b1151,10002,Rio de Janeiro,RJ
+c679,b776,10003,Curitiba,PR
+c680,b366,10001,Salvador,BA
+c681,b163,10002,Rio de Janeiro,RJ
+c682,b1900,10001,Salvador,BA
+c683,b1493,10003,Curitiba,PR
+c684,b1728,10001,Salvador,BA
+c685,b0,10000,Sao Paulo,SP
+c686,b797,10001,Salvador,BA
+c687,b353,10001,Salvador,BA
+c688,b940,10002,Rio de Janeiro,RJ
+c689,b38,10002,Rio de Janeiro,RJ
+c690,b530,10003,Curitiba,PR
+c691,b168,10000,Sao Paulo,SP
+c692,b1423,10003,Curitiba,PR
+c693,b1154,10001,Salvador,BA
+c694,b1040,10002,Rio de Janeiro,RJ
+c695,b773,10001,Salvador,BA
+c696,b338,10000,Sao Paulo,SP
+c697,b1164,10001,Salvador,BA
+c698,b1899,10000,Sao Paulo,SP
+c699,b501,10003,Curitiba,PR
+c700,b584,10001,Salvador,BA
+c701,b381,10001,Salvador,BA
+c702,b1810,10003,Curitiba,PR
+c703,b1666,10001,Salvador,BA
+c704,b1833,10002,Rio de Janeiro,RJ
+c705,b698,10003,Curitiba,PR
+c706,b1189,10003,Curitiba,PR
+c707,b747,10001,Salvador,BA
+c708,b935,10001,Salvador,BA
+c709,b1265,10002,Rio de Janeiro,RJ
+c710,b830,10002,Rio de Janeiro,RJ
+c711,b1201,10002,Rio de Janeiro,RJ
+c712,b1516,10001,Salvador,BA
+c713,b1691,10002,Rio de Janeiro,RJ
+c714,b1161,10000,Sao Paulo,SP
+c715,b1485,10001,Salvador,BA
+c716,b1379,10003,Curitiba,PR
+c717,b1252,10001,Salvador,BA
+c718,b102,10002,Rio de Janeiro,RJ
+c719,b1895,10001,Salvador,BA
+c720,b1424,10001,Salvador,BA
+c721,b1029,10001,Salvador,BA
+c722,b320,10002,Rio de Janeiro,RJ
+c723,b705,10000,Sao Paulo,SP
+c724,b1140,10001,Salvador,BA
+c725,b1018,10002,Rio de Janeiro,RJ
+c726,b1679,10000,Sao Paulo,SP
+c727,b509,10002,Rio de Janeiro,RJ
+c728,b380,10000,Sao Paulo,SP
+c729,b815,10002,Rio de Janeiro,RJ
+c730,b20,10001,Salvador,BA
+c731,b1092,10000,Sao Paulo,SP
+c732,b1539,10002,Rio de Janeiro,RJ
+c733,b1098,10000,Sao Paulo,SP
+c734,b1173,10002,Rio de Janeiro,RJ
+c735,b1648,10000,Sao Paulo,SP
+c736,b1211,10001,Salvador,BA
+c737,b748,10003,Curitiba,PR
+c738,b426,10002,Rio de Janeiro,RJ
+c739,b547,10000,Sao Paulo,SP
+c740,b1392,10000,Sao Paulo,SP
+c741,b531,10000,Sao Paulo,SP
+c742,b107,10000,Sao Paulo,SP
+c743,b1654,10000,Sao Paulo,SP
+c744,b1138,10000,Sao Paulo,SP
+c745,b1648,10000,Sao Paulo,SP
+c746,b835,10003,Curitiba,PR
+c747,b56,10001,Salvador,BA
+c748,b1252,10003,Curitiba,PR
+c749,b561,10002,Rio de Janeiro,RJ
+c750,b518,10000,Sao Paulo,SP
+c751,b687,10000,Sao Paulo,SP
+c752,b1985,10002,Rio de Janeiro,RJ
+c753,b1883,10003,Curitiba,PR
+c754,b1056,10000,Sao Paulo,SP
+c755,b1488,10003,Curitiba,PR
+c756,b708,10003,Curitiba,PR
+c757,b157,10003,Curitiba,PR
+c758,b1480,10000,Sao Paulo,SP
+c759,b1659,10001,Salvador,BA
+c760,b1939,10001,Salvador,BA
+c761,b877,10001,Salvador,BA
+c762,b703,10003,Curitiba,PR
+c763,b1816,10000,Sao Paulo,SP
+c764,b925,10003,Curitiba,PR
+c765,b1377,10001,Salvador,BA
+c766,b1332,10003,Curitiba,PR
+c767,b72,10000,Sao Paulo,SP
+c768,b408,10002,Rio de Janeiro,RJ
+c769,b649,10002,Rio de Janeiro,RJ
+c770,b1800,10002,Rio de Janeiro,RJ
+c771,b808,10003,Curitiba,PR
+c772,b750,10002,Rio de Janeiro,RJ
+c773,b1302,10003,Curitiba,PR
+c774,b845,10003,Curitiba,PR
+c775,b1863,10003,Curitiba,PR
+c776,b415,10003,Curitiba,PR
+c777,b668,10000,Sao Paulo,SP
+c778,b26,10003,Curitiba,PR
+c779,b977,10002,Rio de Janeiro,RJ
+c780,b119,10002,Rio de Janeiro,RJ
+c781,b693,10002,Rio de Janeiro,RJ
+c782,b373,10001,Salvador,BA
+c783,b1594,10003,Curitiba,PR
+c784,b1304,10001,Salvador,BA
+c785,b453,10003,Curitiba,PR
+c786,b1915,10001,Salvador,BA
+c787,b1174,10003,Curitiba,PR
+c788,b1492,10001,Salvador,BA
+c789,b224,10002,Rio de Janeiro,RJ
+c790,b429,10001,Salvador,BA
+c791,b1700,10003,Curitiba,PR
+c792,b455,10002,Rio de Janeiro,RJ
+c793,b319,10003,Curitiba,PR
+c794,b288,10001,Salvador,BA
+c795,b610,10002,Rio de Janeiro,RJ
+c796,b412,10002,Rio de Janeiro,RJ
+c797,b1443,10000,Sao Paulo,SP
+c798,b11,10000,Sao Paulo,SP
+c799,b680,10000,Sao Paulo,SP
+c800,b848,10000,Sao Paulo,SP
+c801,b114,10002,Rio de Janeiro,RJ
+c802,b630,10000,Sao Paulo,SP
+c803,b1224,10001,Salvador,BA
+c804,b506,10001,Salvador,BA
+c805,b951,10001,Salvador,BA
+c806,b1859,10001,Salvador,BA
+c807,b357,10003,Curitiba,PR
+c808,b1533,10003,Curitiba,PR
+c809,b41,10001,Salvador,BA
+c810,b1051,10002,Rio de Janeiro,RJ
+c811,b1394,10002,Rio de Janeiro,RJ
+c812,b1104,10000,Sao Paulo,SP
+c813,b100,10001,Salvador,BA
+c814,b167,10000,Sao Paulo,SP
+c815,b904,10003,Curitiba,PR
+c816,b65,10001,Salvador,BA
+c817,b1945,10001,Salvador,BA
+c818,b1444,10000,Sao Paulo,SP
+c819,b772,10003,Curitiba,PR
+c820,b1108,10000,Sao Paulo,SP
+c821,b1905,10000,Sao Paulo,SP
+c822,b1743,10003,Curitiba,PR
+c823,b1971,10000,Sao Paulo,SP
+c824,b359,10003,Curitiba,PR
+c825,b936,10003,Curitiba,PR
+c826,b912,10000,Sao Paulo,SP
+c827,b1435,10003,Curitiba,PR
+c828,b1613,10003,Curitiba,PR
+c829,b738,10003,Curitiba,PR
+c830,b1320,10000,Sao Paulo,SP
+c831,b26,10003,Curitiba,PR
+c832,b1935,10003,Curitiba,PR
+c833,b412,10001,Salvador,BA
+c834,b735,10001,Salvador,BA
+c835,b1881,10003,Curitiba,PR
+c836,b166,10001,Salvador,BA
+c837,b848,10003,Curitiba,PR
+c838,b885,10002,Rio de Janeiro,RJ
+c839,b1084,10003,Curitiba,PR
+c840,b1728,10003,Curitiba,PR
+c841,b1171,10000,Sao Paulo,SP
+c842,b1089,10001,Salvador,BA
+c843,b215,10000,Sao Paulo,SP
+c844,b1334,10003,Curitiba,PR
+c845,b1154,10001,Salvador,BA
+c846,b1148,10003,Curitiba,PR
+c847,b1802,10003,Curitiba,PR
+c848,b633,10003,Curitiba,PR
+c849,b246,10000,Sao Paulo,SP
+c850,b1868,10001,Salvador,BA
+c851,b319,10001,Salvador,BA
+c852,b348,10003,Curitiba,PR
+c853,b1444,10001,Salvador,BA
+c854,b723,10002,Rio de Janeiro,RJ
+c855,b1920,10000,Sao Paulo,SP
+c856,b932,10001,Salvador,BA
+c857,b1725,10003,Curitiba,PR
+c858,b135,10002,Rio de Janeiro,RJ
+c859,b776,10003,Curitiba,PR
+c860,b1590,10002,Rio de Janeiro,RJ
+c861,b187,10001,Salvador,BA
+c862,b551,10003,Curitiba,PR
+c863,b532,10003,Curitiba,PR
+c864,b53,10003,Curitiba,PR
+c865,b621,10001,Salvador,BA
+c866,b189,10000,Sao Paulo,SP
+c867,b743,10002,Rio de Janeiro,RJ
+c868,b1449,10000,Sao Paulo,SP
+c869,b335,10001,Salvador,BA
+c870,b1386,10002,Rio de Janeiro,RJ
+c871,b1433,10003,Curitiba,PR
+c872,b1167,10001,Salvador,BA
+c873,b12,10002,Rio de Janeiro,RJ
+c874,b1632,10002,Rio de Janeiro,RJ
+c875,b1669,10000,Sao Paulo,SP
+c876,b1076,10001,Salvador,BA
+c877,b1260,10002,Rio de Janeiro,RJ
+c878,b1114,10002,Rio de Janeiro,RJ
+c879,b1635,10001,Salvador,BA
+c880,b336,10000,Sao Paulo,SP
+c881,b1695,10000,Sao Paulo,SP
+c882,b1375,10002,Rio de Janeiro,RJ
+c883,b984,10003,Curitiba,PR
+c884,b301,10002,Rio de Janeiro,RJ
+c885,b1730,10001,Salvador,BA
+c886,b1871,10000,Sao Paulo,SP
+c887,b1020,10003,Curitiba,PR
+c888,b1329,10001,Salvador,BA
+c889,b125,10001,Salvador,BA
+c890,b1729,10003,Curitiba,PR
+c891,b1575,10000,Sao Paulo,SP
+c892,b797,10002,Rio de Janeiro,RJ
+c893,b603,10000,Sao Paulo,SP
+c894,b1850,10001,Salvador,BA
+c895,b471,10001,Salvador,BA
+c896,b1795,10000,Sao Paulo,SP
+c897,b1275,10003,Curitiba,PR
+c898,b1407,10002,Rio de Janeiro,RJ
+c899,b1843,10002,Rio de Janeiro,RJ
+c900,b148,10003,Curitiba,PR
+c901,b534,10000,Sao Paulo,SP
+c902,b1478,10003,Curitiba,PR
+c903,b591,10003,Curitiba,PR
+c904,b1913,10002,Rio de Janeiro,RJ
+c905,b322,10003,Curitiba,PR
+c906,b5,10000,Sao Paulo,SP
+c907,b1951,10000,Sao Paulo,SP
+c908,b1596,10003,Curitiba,PR
+c909,b1037,10001,Salvador,BA
+c910,b1726,10002,Rio de Janeiro,RJ
+c911,b1710,10000,Sao Paulo,SP
+c912,b365,10000,Sao Paulo,SP
+c913,b698,10000,Sao Paulo,SP
+c914,b1054,10002,Rio de Janeiro,RJ
+c915,b77,10000,Sao Paulo,SP
+c916,b478,10003,Curitiba,PR
+c917,b975,10001,Salvador,BA
+c918,b494,10000,Sao Paulo,SP
+c919,b479,10003,Curitiba,PR
+c920,b1823,10003,Curitiba,PR
+c921,b90,10003,Curitiba,PR
+c922,b914,10003,Curitiba,PR
+c923,b199,10001,Salvador,BA
+c924,b367,10003,Curitiba,PR
+c925,b1382,10000,Sao Paulo,SP
+c926,b773,10003,Curitiba,PR
+c927,b754,10002,Rio de Janeiro,RJ
+c928,b1629,10001,Salvador,BA
+c929,b655,10001,Salvador,BA
+c930,b626,10001,Salvador,BA
+c931,b37,10002,Rio de Janeiro,RJ
+c932,b517,10001,Salvador,BA
+c933,b58,10001,Salvador,BA
+c934,b1599,10000,Sao Paulo,SP
+c935,b1247,10001,Salvador,BA
+c936,b863,10003,Curitiba,PR
+c937,b1899,10003,Curitiba,PR
+c938,b1815,10001,Salvador,BA
+c939,b1646,10002,Rio de Janeiro,RJ
+c940,b1399,10003,Curitiba,PR
+c941,b1159,10000,Sao Paulo,SP
+c942,b1000,10002,Rio de Janeiro,RJ
+c943,b556,10001,Salvador,BA
+c944,b1484,10002,Rio de Janeiro,RJ
+c945,b1247,10000,Sao Paulo,SP
+c946,b19,10001,Salvador,BA
+c947,b61,10000,Sao Paulo,SP
+c948,b1323,10003,Curitiba,PR
+c949,b1889,10003,Curitiba,PR
+c950,b1415,10000,Sao Paulo,SP
+c951,b38,10002,Rio de Janeiro,RJ
+c952,b1237,10000,Sao Paulo,SP
+c953,b137,10001,Salvador,BA
+c954,b1039,10003,Curitiba,PR
+c955,b1527,10000,Sao Paulo,SP
+c956,b103,10000,Sao Paulo,SP
+c957,b1587,10000,Sao Paulo,SP
+c958,b343,10001,Salvador,BA
+c959,b750,10001,Salvador,BA
+c960,b1971,10003,Curitiba,PR
+c961,b1974,10003,Curitiba,PR
+c962,b921,10000,Sao Paulo,SP
+c963,b1780,10002,Rio de Janeiro,RJ
+c964,b1972,10003,Curitiba,PR
+c965,b1668,10001,Salvador,BA
+c966,b501,10003,Curitiba,PR
+c967,b918,10003,Curitiba,PR
+c968,b572,10001,Salvador,BA
+c969,b780,10003,Curitiba,PR
+c970,b1146,10000,Sao Paulo,SP
+c971,b871,10003,Curitiba,PR
+c972,b1213,10001,Salvador,BA
+c973,b433,10003,Curitiba,PR
+c974,b131,10000,Sao Paulo,SP
+c975,b413,10002,Rio de Janeiro,RJ
+c976,b1003,10003,Curitiba,PR
+c977,b776,10000,Sao Paulo,SP
+c978,b105,10002,Rio de Janeiro,RJ
+c979,b563,10002,Rio de Janeiro,RJ
+c980,b1506,10002,Rio de Janeiro,RJ
+c981,b592,10000,Sao Paulo,SP
+c982,b274,10001,Salvador,BA
+c983,b1333,10000,Sao Paulo,SP
+c984,b1005,10003,Curitiba,PR
+c985,b1449,10000,Sao Paulo,SP
+c986,b1917,10002,Rio de Janeiro,RJ
+c987,b23,10003,Curitiba,PR
+c988,b1434,10001,Salvador,BA
+c989,b307,10002,Rio de Janeiro,RJ
+c990,b445,10000,Sao Paulo,SP
+c991,b238,10000,Sao Paulo,SP
+c992,b917,10002,Rio de Janeiro,RJ
+c993,b850,10002,Rio de Janeiro,RJ
+c994,b1333,10001,Salvador,BA
+c995,b1759,10002,Rio de Janeiro,RJ
+c996,b1161,10003,Curitiba,PR
+c997,b936,10000,Sao Paulo,SP
+c998,b250,10001,Salvador,BA
+c999,b1256,10001,Salvador,BA
+c1000,b1111,10003,Curitiba,PR
+c1001,b948,10001,Salvador,BA
+c1002,b1527,10003,Curitiba,PR
+c1003,b44,10002,Rio de Janeiro,RJ
+c1004,b447,10003,Curitiba,PR
+c1005,b1110,10002,Rio de Janeiro,RJ
+c1006,b679,10002,Rio de Janeiro,RJ
+c1007,b543,10000,Sao Paulo,SP
+c1008,b1224,10002,Rio de Janeiro,RJ
+c1009,b490,10002,Rio de Janeiro,RJ
+c1010,b319,10002,Rio de Janeiro,RJ
+c1011,b594,10003,Curitiba,PR
+c1012,b683,10000,Sao Paulo,SP
+c1013,b755,10003,Curitiba,PR
+c1014,b1196,10003,Curitiba,PR
+c1015,b1888,10001,Salvador,BA
+c1016,b1159,10000,Sao Paulo,SP
+c1017,b1919,10000,Sao Paulo,SP
+c1018,b69,10000,Sao Paulo,SP
+c1019,b1190,10003,Curitiba,PR
+c1020,b1726,10001,Salvador,BA
+c1021,b503,10000,Sao Paulo,SP
+c1022,b731,10000,Sao Paulo,SP
+c1023,b1314,10003,Curitiba,PR
+c1024,b659,10001,Salvador,BA
+c1025,b1759,10001,Salvador,BA
+c1026,b1035,10002,Rio de Janeiro,RJ
+c1027,b1767,10002,Rio de Janeiro,RJ
+c1028,b1506,10000,Sao Paulo,SP
+c1029,b701,10002,Rio de Janeiro,RJ
+c1030,b1163,10001,Salvador,BA
+c1031,b647,10001,Salvador,BA
+c1032,b1987,10000,Sao Paulo,SP
+c1033,b1035,10000,Sao Paulo,SP
+c1034,b1866,10000,Sao Paulo,SP
+c1035,b555,10001,Salvador,BA
+c1036,b896,10003,Curitiba,PR
+c1037,b1376,10000,Sao Paulo,SP
+c1038,b1574,10002,Rio de Janeiro,RJ
+c1039,b611,10002,Rio de Janeiro,RJ
+c1040,b178,10002,Rio de Janeiro,RJ
+c1041,b1271,10001,Salvador,BA
+c1042,b563,10000,Sao Paulo,SP
+c1043,b1569,10000,Sao Paulo,SP
+c1044,b1060,10002,Rio de Janeiro,RJ
+c1045,b1798,10003,Curitiba,PR
+c1046,b411,10000,Sao Paulo,SP
+c1047,b701,10001,Salvador,BA
+c1048,b364,10000,Sao Paulo,SP
+c1049,b207,10000,Sao Paulo,SP
+c1050,b872,10003,Curitiba,PR
+c1051,b647,10002,Rio de Janeiro,RJ
+c1052,b883,10003,Curitiba,PR
+c1053,b1613,10000,Sao Paulo,SP
+c1054,b705,10001,Salvador,BA
+c1055,b1707,10003,Curitiba,PR
+c1056,b257,10002,Rio de Janeiro,RJ
+c1057,b1929,10002,Rio de Janeiro,RJ
+c1058,b1659,10002,Rio de Janeiro,RJ
+c1059,b1096,10003,Curitiba,PR
+c1060,b339,10001,Salvador,BA
+c1061,b1151,10000,Sao Paulo,SP
+c1062,b1679,10003,Curitiba,PR
+c1063,b946,10000,Sao Paulo,SP
+c1064,b193,10002,Rio de Janeiro,RJ
+c1065,b1360,10000,Sao Paulo,SP
+c1066,b343,10002,Rio de Janeiro,RJ
+c1067,b1776,10002,Rio de Janeiro,RJ
+c1068,b1305,10002,Rio de Janeiro,RJ
+c1069,b1165,10003,Curitiba,PR
+c1070,b1241,10002,Rio de Janeiro,RJ
+c1071,b376,10002,Rio de Janeiro,RJ
+c1072,b1934,10002,Rio de Janeiro,RJ
+c1073,b258,10001,Salvador,BA
+c1074,b52,10003,Curitiba,PR
+c1075,b230,10002,Rio de Janeiro,RJ
+c1076,b521,10000,Sao Paulo,SP
+c1077,b732,10003,Curitiba,PR
+c1078,b108,10000,Sao Paulo,SP
+c1079,b1489,10002,Rio de Janeiro,RJ
+c1080,b1151,10001,Salvador,BA
+c1081,b179,10000,Sao Paulo,SP
+c1082,b303,10000,Sao Paulo,SP
+c1083,b247,10002,Rio de Janeiro,RJ
+c1084,b460,10001,Salvador,BA
+c1085,b1571,10000,Sao Paulo,SP
+c1086,b771,10003,Curitiba,PR
+c1087,b723,10002,Rio de Janeiro,RJ
+c1088,b277,10003,Curitiba,PR
+c1089,b684,10000,Sao Paulo,SP
+c1090,b767,10001,Salvador,BA
+c1091,b1241,10003,Curitiba,PR
+c1092,b656,10002,Rio de Janeiro,RJ
+c1093,b722,10001,Salvador,BA
+c1094,b1437,10000,Sao Paulo,SP
+c1095,b940,10001,Salvador,BA
+c1096,b1256,10001,Salvador,BA
+c1097,b828,10003,Curitiba,PR
+c1098,b343,10000,Sao Paulo,SP
+c1099,b53,10001,Salvador,BA
+c1100,b1682,10002,Rio de Janeiro,RJ
+c1101,b581,10002,Rio de Janeiro,RJ
+c1102,b1173,10003,Curitiba,PR
+c1103,b1234,10001,Salvador,BA
+c1104,b39,10003,Curitiba,PR
+c1105,b1511,10002,Rio de Janeiro,RJ
+c1106,b1776,10002,Rio de Janeiro,RJ
+c1107,b999,10001,Salvador,BA
+c1108,b328,10002,Rio de Janeiro,RJ
+c1109,b1322,10002,Rio de Janeiro,RJ
+c1110,b1827,10001,Salvador,BA
+c1111,b800,10002,Rio de Janeiro,RJ
+c1112,b1261,10000,Sao Paulo,SP
+c1113,b1480,10001,Salvador,BA
+c1114,b616,10000,Sao Paulo,SP
+c1115,b34,10003,Curitiba,PR
+c1116,b378,10000,Sao Paulo,SP
+c1117,b1155,10003,Curitiba,PR
+c1118,b1977,10000,Sao Paulo,SP
+c1119,b1810,10002,Rio de Janeiro,RJ
+c1120,b1081,10002,Rio de Janeiro,RJ
+c1121,b1404,10001,Salvador,BA
+c1122,b1054,10003,Curitiba,PR
+c1123,b767,10002,Rio de Janeiro,RJ
+c1124,b1748,10003,Curitiba,PR
+c1125,b528,10000,Sao Paulo,SP
+c1126,b1256,10001,Salvador,BA
+c1127,b251,10000,Sao Paulo,SP
+c1128,b1612,10000,Sao Paulo,SP
+c1129,b168,10002,Rio de Janeiro,RJ
+c1130,b1809,10000,Sao Paulo,SP
+c1131,b1948,10000,Sao Paulo,SP
+c1132,b1157,10000,Sao Paulo,SP
+c1133,b995,10003,Curitiba,PR
+c1134,b266,10001,Salvador,BA
+c1135,b886,10003,Curitiba,PR
+c1136,b1050,10001,Salvador,BA
+c1137,b1548,10000,Sao Paulo,SP
+c1138,b714,10003,Curitiba,PR
+c1139,b1770,10002,Rio de Janeiro,RJ
+c1140,b583,10001,Salvador,BA
+c1141,b801,10000,Sao Paulo,SP
+c1142,b1208,10001,Salvador,BA
+c1143,b1503,10000,Sao Paulo,SP
+c1144,b1685,10002,Rio de Janeiro,RJ
+c1145,b387,10001,Salvador,BA
+c1146,b1613,10001,Salvador,BA
+c1147,b905,10003,Curitiba,PR
+c1148,b1730,10002,Rio de Janeiro,RJ
+c1149,b704,10003,Curitiba,PR
+c1150,b1907,10000,Sao Paulo,SP
+c1151,b1010,10001,Salvador,BA
+c1152,b1279,10003,Curitiba,PR
+c1153,b438,10002,Rio de Janeiro,RJ
+c1154,b627,10002,Rio de Janeiro,RJ
+c1155,b1731,10001,Salvador,BA
+c1156,b1642,10000,Sao Paulo,SP
+c1157,b1129,10001,Salvador,BA
+c1158,b594,10001,Salvador,BA
+c1159,b997,10003,Curitiba,PR
+c1160,b921,10001,Salvador,BA
+c1161,b1899,10003,Curitiba,PR
+c1162,b1041,10002,Rio de Janeiro,RJ
+c1163,b716,10003,Curitiba,PR
+c1164,b225,10002,Rio de Janeiro,RJ
+c1165,b479,10002,Rio de Janeiro,RJ
+c1166,b576,10000,Sao Paulo,SP
+c1167,b853,10001,Salvador,BA
+c1168,b731,10003,Curitiba,PR
+c1169,b1988,10003,Curitiba,PR
+c1170,b867,10003,Curitiba,PR
+c1171,b1375,10000,Sao Paulo,SP
+c1172,b797,10000,Sao Paulo,SP
+c1173,b1301,10002,Rio de Janeiro,RJ
+c1174,b1741,10002,Rio de Janeiro,RJ
+c1175,b262,10002,Rio de Janeiro,RJ
+c1176,b743,10000,Sao Paulo,SP
+c1177,b1644,10002,Rio de Janeiro,RJ
+c1178,b1161,10000,Sao Paulo,SP
+c1179,b1384,10002,Rio de Janeiro,RJ
+c1180,b831,10003,Curitiba,PR
+c1181,b920,10001,Salvador,BA
+c1182,b1913,10002,Rio de Janeiro,RJ
+c1183,b1921,10003,Curitiba,PR
+c1184,b1941,10003,Curitiba,PR
+c1185,b861,10000,Sao Paulo,SP
+c1186,b1602,10002,Rio de Janeiro,RJ
+c1187,b1554,10001,Salvador,BA
+c1188,b1199,10003,Curitiba,PR
+c1189,b1748,10001,Salvador,BA
+c1190,b517,10001,Salvador,BA
+c1191,b15,10002,Rio de Janeiro,RJ
+c1192,b368,10000,Sao Paulo,SP
+c1193,b566,10002,Rio de Janeiro,RJ
+c1194,b656,10001,Salvador,BA
+c1195,b195,10002,Rio de Janeiro,RJ
+c1196,b1228,10003,Curitiba,PR
+c1197,b272,10001,Salvador,BA
+c1198,b1839,10002,Rio de Janeiro,RJ
+c1199,b846,10000,Sao Paulo,SP
+c1200,b229,10000,Sao Paulo,SP
+c1201,b1284,10003,Curitiba,PR
+c1202,b540,10002,Rio de Janeiro,RJ
+c1203,b41,10002,Rio de Janeiro,RJ
+c1204,b1692,10001,Salvador,BA
+c1205,b1877,10000,Sao Paulo,SP
+c1206,b637,10002,Rio de Janeiro,RJ
+c1207,b1039,10002,Rio de Janeiro,RJ
+c1208,b1348,10001,Salvador,BA
+c1209,b1738,10001,Salvador,BA
+c1210,b1408,10002,Rio de Janeiro,RJ
+c1211,b920,10000,Sao Paulo,SP
+c1212,b1197,10002,Rio de Janeiro,RJ
+c1213,b1699,10002,Rio de Janeiro,RJ
+c1214,b455,10001,Salvador,BA
+c1215,b113,10003,Curitiba,PR
+c1216,b871,10002,Rio de Janeiro,RJ
+c1217,b1876,10001,Salvador,BA
+c1218,b1637,10000,Sao Paulo,SP
+c1219,b1848,10002,Rio de Janeiro,RJ
+c1220,b1058,10003,Curitiba,PR
+c1221,b1944,10000,Sao Paulo,SP
+c1222,b1831,10000,Sao Paulo,SP
+c1223,b1615,10001,Salvador,BA
+c1224,b472,10000,Sao Paulo,SP
+c1225,b912,10002,Rio de Janeiro,RJ
+c1226,b682,10001,Salvador,BA
+c1227,b109,10003,Curitiba,PR
+c1228,b1063,10002,Rio de Janeiro,RJ
+c1229,b1998,10003,Curitiba,PR
+c1230,b1679,10001,Salvador,BA
+c1231,b323,10000,Sao Paulo,SP
+c1232,b1497,10000,Sao Paulo,SP
+c1233,b146,10001,Salvador,BA
+c1234,b788,10002,Rio de Janeiro,RJ
+c1235,b51,10002,Rio de Janeiro,RJ
+c1236,b895,10002,Rio de Janeiro,RJ
+c1237,b893,10002,Rio de Janeiro,RJ
+c1238,b1965,10000,Sao Paulo,SP
+c1239,b333,10000,Sao Paulo,SP
+c1240,b874,10002,Rio de Janeiro,RJ
+c1241,b500,10002,Rio de Janeiro,RJ
+c1242,b486,10001,Salvador,BA
+c1243,b1009,10000,Sao Paulo,SP
+c1244,b1159,10003,Curitiba,PR
+c1245,b1077,10000,Sao Paulo,SP
+c1246,b1876,10000,Sao Paulo,SP
+c1247,b1146,10001,Salvador,BA
+c1248,b74,10002,Rio de Janeiro,RJ
+c1249,b138,10000,Sao Paulo,SP
+c1250,b513,10000,Sao Paulo,SP
+c1251,b1251,10001,Salvador,BA
+c1252,b762,10001,Salvador,BA
+c1253,b633,10003,Curitiba,PR
+c1254,b1345,10002,Rio de Janeiro,RJ
+c1255,b1604,10001,Salvador,BA
+c1256,b652,10001,Salvador,BA
+c1257,b854,10001,Salvador,BA
+c1258,b122,10003,Curitiba,PR
+c1259,b1208,10000,Sao Paulo,SP
+c1260,b1310,10003,Curitiba,PR
+c1261,b1413,10000,Sao Paulo,SP
+c1262,b1883,10003,Curitiba,PR
+c1263,b1860,10002,Rio de Janeiro,RJ
+c1264,b1493,10000,Sao Paulo,SP
+c1265,b939,10000,Sao Paulo,SP
+c1266,b1873,10001,Salvador,BA
+c1267,b746,10003,Curitiba,PR
+c1268,b1344,10002,Rio de Janeiro,RJ
+c1269,b1043,10001,Salvador,BA
+c1270,b1716,10002,Rio de Janeiro,RJ
+c1271,b1803,10000,Sao Paulo,SP
+c1272,b945,10003,Curitiba,PR
+c1273,b352,10002,Rio de Janeiro,RJ
+c1274,b480,10003,Curitiba,PR
+c1275,b1907,10001,Salvador,BA
+c1276,b804,10002,Rio de Janeiro,RJ
+c1277,b675,10003,Curitiba,PR
+c1278,b1934,10002,Rio de Janeiro,RJ
+c1279,b682,10003,Curitiba,PR
+c1280,b1856,10003,Curitiba,PR
+c1281,b433,10001,Salvador,BA
+c1282,b1408,10003,Curitiba,PR
+c1283,b726,10003,Curitiba,PR
+c1284,b1414,10002,Rio de Janeiro,RJ
+c1285,b557,10001,Salvador,BA
+c1286,b479,10003,Curitiba,PR
+c1287,b302,10001,Salvador,BA
+c1288,b410,10003,Curitiba,PR
+c1289,b1497,10003,Curitiba,PR
+c1290,b1611,10001,Salvador,BA
+c1291,b31,10002,Rio de Janeiro,RJ
+c1292,b1276,10002,Rio de Janeiro,RJ
+c1293,b1542,10003,Curitiba,PR
+c1294,b1895,10002,Rio de Janeiro,RJ
+c1295,b1836,10002,Rio de Janeiro,RJ
+c1296,b245,10002,Rio de Janeiro,RJ
+c1297,b81,10003,Curitiba,PR
+c1298,b141,10002,Rio de Janeiro,RJ
+c1299,b1256,10000,Sao Paulo,SP
+c1300,b484,10003,Curitiba,PR
+c1301,b497,10002,Rio de Janeiro,RJ
+c1302,b6,10000,Sao Paulo,SP
+c1303,b53,10000,Sao Paulo,SP
+c1304,b802,10003,Curitiba,PR
+c1305,b1353,10001,Salvador,BA
+c1306,b1503,10000,Sao Paulo,SP
+c1307,b1530,10001,Salvador,BA
+c1308,b1396,10002,Rio de Janeiro,RJ
+c1309,b809,10000,Sao Paulo,SP
+c1310,b1912,10003,Curitiba,PR
+c1311,b1444,10000,Sao Paulo,SP
+c1312,b607,10003,Curitiba,PR
+c1313,b85,10000,Sao Paulo,SP
+c1314,b1356,10002,Rio de Janeiro,RJ
+c1315,b534,10000,Sao Paulo,SP
+c1316,b1225,10001,Salvador,BA
+c1317,b1488,10001,Salvador,BA
+c1318,b1911,10002,Rio de Janeiro,RJ
+c1319,b1299,10000,Sao Paulo,SP
+c1320,b549,10000,Sao Paulo,SP
+c1321,b330,10000,Sao Paulo,SP
+c1322,b1252,10001,Salvador,BA
+c1323,b584,10003,Curitiba,PR
+c1324,b22,10001,Salvador,BA
+c1325,b1839,10003,Curitiba,PR
+c1326,b182,10000,Sao Paulo,SP
+c1327,b1709,10000,Sao Paulo,SP
+c1328,b597,10003,Curitiba,PR
+c1329,b122,10002,Rio de Janeiro,RJ
+c1330,b1251,10002,Rio de Janeiro,RJ
+c1331,b1141,10001,Salvador,BA
+c1332,b1128,10000,Sao Paulo,SP
+c1333,b1055,10000,Sao Paulo,SP
+c1334,b1411,10002,Rio de Janeiro,RJ
+c1335,b1024,10002,Rio de Janeiro,RJ
+c1336,b333,10000,Sao Paulo,SP
+c1337,b1449,10003,Curitiba,PR
+c1338,b314,10002,Rio de Janeiro,RJ
+c1339,b960,10000,Sao Paulo,SP
+c1340,b843,10000,Sao Paulo,SP
+c1341,b643,10001,Salvador,BA
+c1342,b494,10001,Salvador,BA
+c1343,b1428,10003,Curitiba,PR
+c1344,b218,10003,Curitiba,PR
+c1345,b63,10001,Salvador,BA
+c1346,b1052,10000,Sao Paulo,SP
+c1347,b922,10001,Salvador,BA
+c1348,b1946,10001,Salvador,BA
+c1349,b4,10003,Curitiba,PR
+c1350,b1714,10001,Salvador,BA
+c1351,b1200,10000,Sao Paulo,SP
+c1352,b1668,10001,Salvador,BA
+c1353,b339,10002,Rio de Janeiro,RJ
+c1354,b619,10002,Rio de Janeiro,RJ
+c1355,b404,10003,Curitiba,PR
+c1356,b1767,10002,Rio de Janeiro,RJ
+c1357,b785,10002,Rio de Janeiro,RJ
+c1358,b1832,10002,Rio de Janeiro,RJ
+c1359,b1653,10003,Curitiba,PR
+c1360,b1454,10003,Curitiba,PR
+c1361,b744,10003,Curitiba,PR
+c1362,b250,10001,Salvador,BA
+c1363,b376,10002,Rio de Janeiro,RJ
+c1364,b1479,10001,Salvador,BA
+c1365,b936,10000,Sao Paulo,SP
+c1366,b1459,10001,Salvador,BA
+c1367,b302,10001,Salvador,BA
+c1368,b1379,10001,Salvador,BA
+c1369,b1822,10000,Sao Paulo,SP
+c1370,b1030,10003,Curitiba,PR
+c1371,b631,10003,Curitiba,PR
+c1372,b362,10000,Sao Paulo,SP
+c1373,b449,10002,Rio de Janeiro,RJ
+c1374,b658,10001,Salvador,BA
+c1375,b1782,10000,Sao Paulo,SP
+c1376,b1243,10003,Curitiba,PR
+c1377,b1683,10002,Rio de Janeiro,RJ
+c1378,b1051,10002,Rio de Janeiro,RJ
+c1379,b1816,10000,Sao Paulo,SP
+c1380,b1880,10000,Sao Paulo,SP
+c1381,b1891,10001,Salvador,BA
+c1382,b1357,10002,Rio de Janeiro,RJ
+c1383,b850,10002,Rio de Janeiro,RJ
+c1384,b397,10003,Curitiba,PR
+c1385,b1706,10000,Sao Paulo,SP
+c1386,b1968,10002,Rio de Janeiro,RJ
+c1387,b1879,10000,Sao Paulo,SP
+c1388,b1383,10003,Curitiba,PR
+c1389,b1929,10003,Curitiba,PR
+c1390,b128,10003,Curitiba,PR
+c1391,b63,10002,Rio de Janeiro,RJ
+c1392,b885,10000,Sao Paulo,SP
+c1393,b318,10002,Rio de Janeiro,RJ
+c1394,b71,10000,Sao Paulo,SP
+c1395,b1127,10000,Sao Paulo,SP
+c1396,b52,10001,Salvador,BA
+c1397,b1947,10000,Sao Paulo,SP
+c1398,b307,10000,Sao Paulo,SP
+c1399,b1936,10001,Salvador,BA
+c1400,b56,10003,Curitiba,PR
+c1401,b1760,10001,Salvador,BA
+c1402,b690,10003,Curitiba,PR
+c1403,b1249,10000,Sao Paulo,SP
+c1404,b658,10002,Rio de Janeiro,RJ
+c1405,b1857,10000,Sao Paulo,SP
+c1406,b199,10000,Sao Paulo,SP
+c1407,b1472,10001,Salvador,BA
+c1408,b527,10000,Sao Paulo,SP
+c1409,b191,10003,Curitiba,PR
+c1410,b368,10000,Sao Paulo,SP
+c1411,b1209,10000,Sao Paulo,SP
+c1412,b1328,10000,Sao Paulo,SP
+c1413,b1703,10000,Sao Paulo,SP
+c1414,b1290,10000,Sao Paulo,SP
+c1415,b453,10001,Salvador,BA
+c1416,b89,10000,Sao Paulo,SP
+c1417,b1442,10000,Sao Paulo,SP
+c1418,b1871,10000,Sao Paulo,SP
+c1419,b1540,10003,Curitiba,PR
+c1420,b429,10003,Curitiba,PR
+c1421,b1421,10000,Sao Paulo,SP
+c1422,b1879,10003,Curitiba,PR
+c1423,b574,10002,Rio de Janeiro,RJ
+c1424,b1556,10000,Sao Paulo,SP
+c1425,b1903,10000,Sao Paulo,SP
+c1426,b1884,10002,Rio de Janeiro,RJ
+c1427,b957,10001,Salvador,BA
+c1428,b1140,10000,Sao Paulo,SP
+c1429,b434,10000,Sao Paulo,SP
+c1430,b1553,10002,Rio de Janeiro,RJ
+c1431,b1245,10001,Salvador,BA
+c1432,b1780,10002,Rio de Janeiro,RJ
+c1433,b1902,10000,Sao Paulo,SP
+c1434,b133,10002,Rio de Janeiro,RJ
+c1435,b513,10001,Salvador,BA
+c1436,b1661,10000,Sao Paulo,SP
+c1437,b1712,10003,Curitiba,PR
+c1438,b957,10001,Salvador,BA
+c1439,b76,10002,Rio de Janeiro,RJ
+c1440,b267,10002,Rio de Janeiro,RJ
+c1441,b1208,10000,Sao Paulo,SP
+c1442,b1127,10003,Curitiba,PR
+c1443,b1798,10001,Salvador,BA
+c1444,b1361,10001,Salvador,BA
+c1445,b740,10003,Curitiba,PR
+c1446,b27,10001,Salvador,BA
+c1447,b1314,10001,Salvador,BA
+c1448,b693,10003,Curitiba,PR
+c1449,b884,10003,Curitiba,PR
+c1450,b1056,10000,Sao Paulo,SP
+c1451,b40,10001,Salvador,BA
+c1452,b499,10003,Curitiba,PR
+c1453,b1666,10001,Salvador,BA
+c1454,b549,10003,Curitiba,PR
+c1455,b1498,10003,Curitiba,PR
+c1456,b1365,10000,Sao Paulo,SP
+c1457,b949,10003,Curitiba,PR
+c1458,b65,10001,Salvador,BA
+c1459,b756,10001,Salvador,BA
+c1460,b85,10002,Rio de Janeiro,RJ
+c1461,b1774,10001,Salvador,BA
+c1462,b1775,10002,Rio de Janeiro,RJ
+c1463,b1298,10002,Rio de Janeiro,RJ
+c1464,b1936,10001,Salvador,BA
+c1465,b973,10002,Rio de Janeiro,RJ
+c1466,b477,10001,Salvador,BA
+c1467,b838,10001,Salvador,BA
+c1468,b1125,10002,Rio de Janeiro,RJ
+c1469,b533,10001,Salvador,BA
+c1470,b753,10000,Sao Paulo,SP
+c1471,b1138,10001,Salvador,BA
+c1472,b1457,10000,Sao Paulo,SP
+c1473,b1805,10003,Curitiba,PR
+c1474,b1570,10001,Salvador,BA
+c1475,b556,10001,Salvador,BA
+c1476,b1975,10002,Rio de Janeiro,RJ
+c1477,b1859,10002,Rio de Janeiro,RJ
+c1478,b1034,10001,Salvador,BA
+c1479,b628,10000,Sao Paulo,SP
+c1480,b704,10001,Salvador,BA
+c1481,b1605,10000,Sao Paulo,SP
+c1482,b379,10003,Curitiba,PR
+c1483,b740,10002,Rio de Janeiro,RJ
+c1484,b773,10003,Curitiba,PR
+c1485,b1898,10002,Rio de Janeiro,RJ
+c1486,b853,10003,Curitiba,PR
+c1487,b1366,10002,Rio de Janeiro,RJ
+c1488,b1606,10000,Sao Paulo,SP
+c1489,b1769,10001,Salvador,BA
+c1490,b1115,10000,Sao Paulo,SP
+c1491,b585,10003,Curitiba,PR
+c1492,b1558,10003,Curitiba,PR
+c1493,b294,10003,Curitiba,PR
+c1494,b1728,10001,Salvador,BA
+c1495,b583,10000,Sao Paulo,SP
+c1496,b480,10000,Sao Paulo,SP
+c1497,b199,10001,Salvador,BA
+c1498,b1556,10001,Salvador,BA
+c1499,b1527,10003,Curitiba,PR
+c1500,b944,10003,Curitiba,PR
+c1501,b942,10002,Rio de Janeiro,RJ
+c1502,b1688,10000,Sao Paulo,SP
+c1503,b1486,10002,Rio de Janeiro,RJ
+c1504,b1521,10003,Curitiba,PR
+c1505,b467,10001,Salvador,BA
+c1506,b1176,10000,Sao Paulo,SP
+c1507,b1733,10001,Salvador,BA
+c1508,b1986,10001,Salvador,BA
+c1509,b1333,10002,Rio de Janeiro,RJ
+c1510,b499,10002,Rio de Janeiro,RJ
+c1511,b1080,10002,Rio de Janeiro,RJ
+c1512,b1631,10003,Curitiba,PR
+c1513,b1792,10003,Curitiba,PR
+c1514,b848,10002,Rio de Janeiro,RJ
+c1515,b1422,10002,Rio de Janeiro,RJ
+c1516,b119,10002,Rio de Janeiro,RJ
+c1517,b693,10003,Curitiba,PR
+c1518,b759,10003,Curitiba,PR
+c1519,b705,10002,Rio de Janeiro,RJ
+c1520,b427,10000,Sao Paulo,SP
+c1521,b1015,10000,Sao Paulo,SP
+c1522,b404,10001,Salvador,BA
+c1523,b1497,10003,Curitiba,PR
+c1524,b325,10001,Salvador,BA
+c1525,b356,10001,Salvador,BA
+c1526,b193,10001,Salvador,BA
+c1527,b101,10001,Salvador,BA
+c1528,b1546,10003,Curitiba,PR
+c1529,b1501,10001,Salvador,BA
+c1530,b1213,10002,Rio de Janeiro,RJ
+c1531,b1410,10002,Rio de Janeiro,RJ
+c1532,b1861,10000,Sao Paulo,SP
+c1533,b1327,10003,Curitiba,PR
+c1534,b1473,10003,Curitiba,PR
+c1535,b165,10000,Sao Paulo,SP
+c1536,b1886,10000,Sao Paulo,SP
+c1537,b937,10000,Sao Paulo,SP
+c1538,b283,10002,Rio de Janeiro,RJ
+c1539,b47,10001,Salvador,BA
+c1540,b1439,10002,Rio de Janeiro,RJ
+c1541,b400,10003,Curitiba,PR
+c1542,b653,10002,Rio de Janeiro,RJ
+c1543,b92,10001,Salvador,BA
+c1544,b437,10000,Sao Paulo,SP
+c1545,b1197,10001,Salvador,BA
+c1546,b498,10002,Rio de Janeiro,RJ
+c1547,b1673,10003,Curitiba,PR
+c1548,b1910,10002,Rio de Janeiro,RJ
+c1549,b882,10002,Rio de Janeiro,RJ
+c1550,b520,10000,Sao Paulo,SP
+c1551,b1065,10001,Salvador,BA
+c1552,b567,10003,Curitiba,PR
+c1553,b1543,10000,Sao Paulo,SP
+c1554,b1815,10000,Sao Paulo,SP
+c1555,b517,10001,Salvador,BA
+c1556,b205,10001,Salvador,BA
+c1557,b1308,10001,Salvador,BA
+c1558,b841,10000,Sao Paulo,SP
+c1559,b1271,10000,Sao Paulo,SP
+c1560,b839,10002,Rio de Janeiro,RJ
+c1561,b1523,10002,Rio de Janeiro,RJ
+c1562,b1615,10000,Sao Paulo,SP
+c1563,b1034,10000,Sao Paulo,SP
+c1564,b1331,10003,Curitiba,PR
+c1565,b484,10001,Salvador,BA
+c1566,b1697,10003,Curitiba,PR
+c1567,b410,10002,Rio de Janeiro,RJ
+c1568,b1427,10001,Salvador,BA
+c1569,b722,10003,Curitiba,PR
+c1570,b27,10002,Rio de Janeiro,RJ
+c1571,b426,10002,Rio de Janeiro,RJ
+c1572,b1078,10000,Sao Paulo,SP
+c1573,b173,10003,Curitiba,PR
+c1574,b1388,10000,Sao Paulo,SP
+c1575,b349,10001,Salvador,BA
+c1576,b1494,10002,Rio de Janeiro,RJ
+c1577,b1170,10000,Sao Paulo,SP
+c1578,b389,10000,Sao Paulo,SP
+c1579,b1031,10002,Rio de Janeiro,RJ
+c1580,b700,10001,Salvador,BA
+c1581,b380,10003,Curitiba,PR
+c1582,b1612,10001,Salvador,BA
+c1583,b301,10003,Curitiba,PR
+c1584,b1621,10002,Rio de Janeiro,RJ
+c1585,b1816,10001,Salvador,BA
+c1586,b667,10000,Sao Paulo,SP
+c1587,b397,10002,Rio de Janeiro,RJ
+c1588,b58,10003,Curitiba,PR
+c1589,b489,10003,Curitiba,PR
+c1590,b764,10001,Salvador,BA
+c1591,b896,10002,Rio de Janeiro,RJ
+c1592,b1473,10003,Curitiba,PR
+c1593,b1424,10002,Rio de Janeiro,RJ
+c1594,b1902,10002,Rio de Janeiro,RJ
+c1595,b539,10000,Sao Paulo,SP
+c1596,b1403,10000,Sao Paulo,SP
+c1597,b676,10002,Rio de Janeiro,RJ
+c1598,b1226,10001,Salvador,BA
+c1599,b1413,10001,Salvador,BA
+c1600,b191,10002,Rio de Janeiro,RJ
+c1601,b1239,10002,Rio de Janeiro,RJ
+c1602,b1369,10000,Sao Paulo,SP
+c1603,b1286,10002,Rio de Janeiro,RJ
+c1604,b394,10000,Sao Paulo,SP
+c1605,b1133,10003,Curitiba,PR
+c1606,b1978,10003,Curitiba,PR
+c1607,b1214,10002,Rio de Janeiro,RJ
+c1608,b3,10001,Salvador,BA
+c1609,b107,10001,Salvador,BA
+c1610,b1786,10002,Rio de Janeiro,RJ
+c1611,b230,10002,Rio de Janeiro,RJ
+c1612,b371,10002,Rio de Janeiro,RJ
+c1613,b1275,10003,Curitiba,PR
+c1614,b9,10002,Rio de Janeiro,RJ
+c1615,b1266,10003,Curitiba,PR
+c1616,b1043,10002,Rio de Janeiro,RJ
+c1617,b739,10002,Rio de Janeiro,RJ
+c1618,b1983,10000,Sao Paulo,SP
+c1619,b1143,10002,Rio de Janeiro,RJ
+c1620,b1381,10002,Rio de Janeiro,RJ
+c1621,b911,10002,Rio de Janeiro,RJ
+c1622,b1513,10001,Salvador,BA
+c1623,b1756,10001,Salvador,BA
+c1624,b1164,10003,Curitiba,PR
+c1625,b1154,10001,Salvador,BA
+c1626,b1594,10003,Curitiba,PR
+c1627,b1335,10001,Salvador,BA
+c1628,b1626,10001,Salvador,BA
+c1629,b1729,10001,Salvador,BA
+c1630,b36,10001,Salvador,BA
+c1631,b890,10002,Rio de Janeiro,RJ
+c1632,b1787,10002,Rio de Janeiro,RJ
+c1633,b1668,10000,Sao Paulo,SP
+c1634,b1686,10000,Sao Paulo,SP
+c1635,b1295,10000,Sao Paulo,SP
+c1636,b679,10000,Sao Paulo,SP
+c1637,b1609,10000,Sao Paulo,SP
+c1638,b1003,10001,Salvador,BA
+c1639,b495,10003,Curitiba,PR
+c1640,b1395,10003,Curitiba,PR
+c1641,b738,10000,Sao Paulo,SP
+c1642,b63,10000,Sao Paulo,SP
+c1643,b292,10000,Sao Paulo,SP
+c1644,b1776,10001,Salvador,BA
+c1645,b112,10000,Sao Paulo,SP
+c1646,b1501,10002,Rio de Janeiro,RJ
+c1647,b588,10002,Rio de Janeiro,RJ
+c1648,b1921,10000,Sao Paulo,SP
+c1649,b628,10001,Salvador,BA
+c1650,b1343,10000,Sao Paulo,SP
+c1651,b35,10002,Rio de Janeiro,RJ
+c1652,b1869,10001,Salvador,BA
+c1653,b212,10003,Curitiba,PR
+c1654,b616,10002,Rio de Janeiro,RJ
+c1655,b461,10000,Sao Paulo,SP
+c1656,b593,10000,Sao Paulo,SP
+c1657,b88,10002,Rio de Janeiro,RJ
+c1658,b1433,10002,Rio de Janeiro,RJ
+c1659,b1552,10002,Rio de Janeiro,RJ
+c1660,b1674,10001,Salvador,BA
+c1661,b116,10002,Rio de Janeiro,RJ
+c1662,b1238,10002,Rio de Janeiro,RJ
+c1663,b1418,10002,Rio de Janeiro,RJ
+c1664,b1618,10003,Curitiba,PR
+c1665,b1702,10000,Sao Paulo,SP
+c1666,b1300,10001,Salvador,BA
+c1667,b142,10001,Salvador,BA
+c1668,b1076,10001,Salvador,BA
+c1669,b683,10002,Rio de Janeiro,RJ
+c1670,b1733,10000,Sao Paulo,SP
+c1671,b1426,10003,Curitiba,PR
+c1672,b1219,10000,Sao Paulo,SP
+c1673,b1204,10000,Sao Paulo,SP
+c1674,b1684,10002,Rio de Janeiro,RJ
+c1675,b833,10001,Salvador,BA
+c1676,b110,10003,Curitiba,PR
+c1677,b532,10003,Curitiba,PR
+c1678,b1202,10000,Sao Paulo,SP
+c1679,b775,10003,Curitiba,PR
+c1680,b1748,10002,Rio de Janeiro,RJ
+c1681,b454,10003,Curitiba,PR
+c1682,b1476,10002,Rio de Janeiro,RJ
+c1683,b52,10001,Salvador,BA
+c1684,b1953,10000,Sao Paulo,SP
+c1685,b1704,10000,Sao Paulo,SP
+c1686,b1198,10000,Sao Paulo,SP
+c1687,b471,10000,Sao Paulo,SP
+c1688,b671,10000,Sao Paulo,SP
+c1689,b1873,10003,Curitiba,PR
+c1690,b322,10002,Rio de Janeiro,RJ
+c1691,b1430,10003,Curitiba,PR
+c1692,b1092,10002,Rio de Janeiro,RJ
+c1693,b1524,10001,Salvador,BA
+c1694,b1998,10000,Sao Paulo,SP
+c1695,b104,10003,Curitiba,PR
+c1696,b1163,10003,Curitiba,PR
+c1697,b1469,10001,Salvador,BA
+c1698,b1460,10001,Salvador,BA
+c1699,b401,10002,Rio de Janeiro,RJ
+c1700,b887,10002,Rio de Janeiro,RJ
+c1701,b1832,10001,Salvador,BA
+c1702,b1106,10003,Curitiba,PR
+c1703,b1410,10001,Salvador,BA
+c1704,b1550,10000,Sao Paulo,SP
+c1705,b653,10002,Rio de Janeiro,RJ
+c1706,b1749,10003,Curitiba,PR
+c1707,b107,10001,Salvador,BA
+c1708,b790,10002,Rio de Janeiro,RJ
+c1709,b406,10000,Sao Paulo,SP
+c1710,b1004,10003,Curitiba,PR
+c1711,b459,10002,Rio de Janeiro,RJ
+c1712,b1948,10000,Sao Paulo,SP
+c1713,b1639,10001,Salvador,BA
+c1714,b310,10000,Sao Paulo,SP
+c1715,b1124,10001,Salvador,BA
+c1716,b466,10002,Rio de Janeiro,RJ
+c1717,b250,10001,Salvador,BA
+c1718,b1371,10001,Salvador,BA
+c1719,b882,10000,Sao Paulo,SP
+c1720,b1536,10003,Curitiba,PR
+c1721,b1521,10003,Curitiba,PR
+c1722,b1856,10000,Sao Paulo,SP
+c1723,b1763,10001,Salvador,BA
+c1724,b910,10002,Rio de Janeiro,RJ
+c1725,b150,10003,Curitiba,PR
+c1726,b1644,10002,Rio de Janeiro,RJ
+c1727,b1603,10003,Curitiba,PR
+c1728,b1271,10001,Salvador,BA
+c1729,b1077,10002,Rio de Janeiro,RJ
+c1730,b1520,10001,Salvador,BA
+c1731,b1683,10003,Curitiba,PR
+c1732,b963,10003,Curitiba,PR
+c1733,b575,10003,Curitiba,PR
+c1734,b1774,10000,Sao Paulo,SP
+c1735,b1617,10001,Salvador,BA
+c1736,b1599,10003,Curitiba,PR
+c1737,b1265,10003,Curitiba,PR
+c1738,b2,10001,Salvador,BA
+c1739,b964,10002,Rio de Janeiro,RJ
+c1740,b1859,10002,Rio de Janeiro,RJ
+c1741,b1719,10003,Curitiba,PR
+c1742,b1454,10002,Rio de Janeiro,RJ
+c1743,b856,10003,Curitiba,PR
+c1744,b348,10000,Sao Paulo,SP
+c1745,b1945,10003,Curitiba,PR
+c1746,b265,10002,Rio de Janeiro,RJ
+c1747,b1094,10002,Rio de Janeiro,RJ
+c1748,b5,10001,Salvador,BA
+c1749,b1188,10002,Rio de Janeiro,RJ
+c1750,b924,10001,Salvador,BA
+c1751,b904,10002,Rio de Janeiro,RJ
+c1752,b1962,10000,Sao Paulo,SP
+c1753,b1525,10000,Sao Paulo,SP
+c1754,b1627,10001,Salvador,BA
+c1755,b954,10003,Curitiba,PR
+c1756,b1684,10000,Sao Paulo,SP
+c1757,b24,10000,Sao Paulo,SP
+c1758,b1514,10000,Sao Paulo,SP
+c1759,b1245,10002,Rio de Janeiro,RJ
+c1760,b1131,10003,Curitiba,PR
+c1761,b1789,10003,Curitiba,PR
+c1762,b1137,10000,Sao Paulo,SP
+c1763,b851,10001,Salvador,BA
+c1764,b135,10002,Rio de Janeiro,RJ
+c1765,b326,10001,Salvador,BA
+c1766,b755,10003,Curitiba,PR
+c1767,b1395,10001,Salvador,BA
+c1768,b305,10002,Rio de Janeiro,RJ
+c1769,b1368,10003,Curitiba,PR
+c1770,b1896,10001,Salvador,BA
+c1771,b441,10003,Curitiba,PR
+c1772,b1798,10000,Sao Paulo,SP
+c1773,b19,10001,Salvador,BA
+c1774,b1572,10000,Sao Paulo,SP
+c1775,b290,10003,Curitiba,PR
+c1776,b129,10003,Curitiba,PR
+c1777,b522,10003,Curitiba,PR
+c1778,b552,10003,Curitiba,PR
+c1779,b644,10000,Sao Paulo,SP
+c1780,b1284,10000,Sao Paulo,SP
+c1781,b261,10000,Sao Paulo,SP
+c1782,b49,10003,Curitiba,PR
+c1783,b1963,10002,Rio de Janeiro,RJ
+c1784,b1160,10003,Curitiba,PR
+c1785,b86,10000,Sao Paulo,SP
+c1786,b508,10002,Rio de Janeiro,RJ
+c1787,b1558,10003,Curitiba,PR
+c1788,b257,10002,Rio de Janeiro,RJ
+c1789,b542,10002,Rio de Janeiro,RJ
+c1790,b1249,10001,Salvador,BA
+c1791,b301,10002,Rio de Janeiro,RJ
+c1792,b527,10001,Salvador,BA
+c1793,b129,10002,Rio de Janeiro,RJ
+c1794,b1866,10002,Rio de Janeiro,RJ
+c1795,b178,10003,Curitiba,PR
+c1796,b91,10000,Sao Paulo,SP
+c1797,b287,10003,Curitiba,PR
+c1798,b1952,10000,Sao Paulo,SP
+c1799,b1770,10001,Salvador,BA
+c1800,b1646,10000,Sao Paulo,SP
+c1801,b36,10002,Rio de Janeiro,RJ
+c1802,b1830,10001,Salvador,BA
+c1803,b432,10003,Curitiba,PR
+c1804,b952,10003,Curitiba,PR
+c1805,b1262,10002,Rio de Janeiro,RJ
+c1806,b510,10001,Salvador,BA
+c1807,b1893,10002,Rio de Janeiro,RJ
+c1808,b606,10003,Curitiba,PR
+c1809,b1206,10000,Sao Paulo,SP
+c1810,b633,10001,Salvador,BA
+c1811,b736,10000,Sao Paulo,SP
+c1812,b292,10002,Rio de Janeiro,RJ
+c1813,b936,10001,Salvador,BA
+c1814,b1480,10003,Curitiba,PR
+c1815,b653,10000,Sao Paulo,SP
+c1816,b239,10003,Curitiba,PR
+c1817,b304,10000,Sao Paulo,SP
+c1818,b1991,10001,Salvador,BA
+c1819,b27,10003,Curitiba,PR
+c1820,b1603,10002,Rio de Janeiro,RJ
+c1821,b217,10003,Curitiba,PR
+c1822,b1476,10000,Sao Paulo,SP
+c1823,b1150,10001,Salvador,BA
+c1824,b745,10002,Rio de Janeiro,RJ
+c1825,b734,10001,Salvador,BA
+c1826,b792,10003,Curitiba,PR
+c1827,b140,10002,Rio de Janeiro,RJ
+c1828,b149,10002,Rio de Janeiro,RJ
+c1829,b1322,10000,Sao Paulo,SP
+c1830,b561,10000,Sao Paulo,SP
+c1831,b830,10001,Salvador,BA
+c1832,b998,10003,Curitiba,PR
+c1833,b849,10000,Sao Paulo,SP
+c1834,b919,10000,Sao Paulo,SP
+c1835,b24,10000,Sao Paulo,SP
+c1836,b1094,10002,Rio de Janeiro,RJ
+c1837,b4,10002,Rio de Janeiro,RJ
+c1838,b666,10001,Salvador,BA
+c1839,b872,10000,Sao Paulo,SP
+c1840,b65,10001,Salvador,BA
+c1841,b1963,10001,Salvador,BA
+c1842,b44,10001,Salvador,BA
+c1843,b1169,10000,Sao Paulo,SP
+c1844,b787,10002,Rio de Janeiro,RJ
+c1845,b61,10002,Rio de Janeiro,RJ
+c1846,b839,10000,Sao Paulo,SP
+c1847,b1255,10003,Curitiba,PR
+c1848,b1364,10003,Curitiba,PR
+c1849,b464,10001,Salvador,BA
+c1850,b115,10003,Curitiba,PR
+c1851,b1448,10002,Rio de Janeiro,RJ
+c1852,b338,10000,Sao Paulo,SP
+c1853,b1814,10001,Salvador,BA
+c1854,b349,10000,Sao Paulo,SP
+c1855,b931,10003,Curitiba,PR
+c1856,b300,10002,Rio de Janeiro,RJ
+c1857,b1667,10003,Curitiba,PR
+c1858,b287,10001,Salvador,BA
+c1859,b446,10001,Salvador,BA
+c1860,b959,10002,Rio de Janeiro,RJ
+c1861,b1005,10001,Salvador,BA
+c1862,b381,10000,Sao Paulo,SP
+c1863,b143,10002,Rio de Janeiro,RJ
+c1864,b1610,10001,Salvador,BA
+c1865,b921,10002,Rio de Janeiro,RJ
+c1866,b776,10001,Salvador,BA
+c1867,b312,10000,Sao Paulo,SP
+c1868,b1851,10000,Sao Paulo,SP
+c1869,b1923,10002,Rio de Janeiro,RJ
+c1870,b1492,10003,Curitiba,PR
+c1871,b827,10003,Curitiba,PR
+c1872,b1799,10001,Salvador,BA
+c1873,b1428,10003,Curitiba,PR
+c1874,b880,10002,Rio de Janeiro,RJ
+c1875,b1557,10003,Curitiba,PR
+c1876,b1152,10003,Curitiba,PR
+c1877,b1493,10003,Curitiba,PR
+c1878,b858,10000,Sao Paulo,SP
+c1879,b1315,10000,Sao Paulo,SP
+c1880,b1266,10000,Sao Paulo,SP
+c1881,b439,10003,Curitiba,PR
+c1882,b376,10000,Sao Paulo,SP
+c1883,b1801,10000,Sao Paulo,SP
+c1884,b672,10002,Rio de Janeiro,RJ
+c1885,b1184,10002,Rio de Janeiro,RJ
+c1886,b175,10002,Rio de Janeiro,RJ
+c1887,b972,10001,Salvador,BA
+c1888,b1820,10001,Salvador,BA
+c1889,b286,10001,Salvador,BA
+c1890,b1501,10000,Sao Paulo,SP
+c1891,b398,10001,Salvador,BA
+c1892,b553,10003,Curitiba,PR
+c1893,b1944,10000,Sao Paulo,SP
+c1894,b1125,10003,Curitiba,PR
+c1895,b1646,10003,Curitiba,PR
+c1896,b262,10001,Salvador,BA
+c1897,b403,10000,Sao Paulo,SP
+c1898,b930,10003,Curitiba,PR
+c1899,b970,10000,Sao Paulo,SP
+c1900,b231,10000,Sao Paulo,SP
+c1901,b1262,10000,Sao Paulo,SP
+c1902,b1550,10003,Curitiba,PR
+c1903,b1126,10002,Rio de Janeiro,RJ
+c1904,b1897,10002,Rio de Janeiro,RJ
+c1905,b1457,10000,Sao Paulo,SP
+c1906,b160,10000,Sao Paulo,SP
+c1907,b1527,10001,Salvador,BA
+c1908,b1634,10000,Sao Paulo,SP
+c1909,b762,10001,Salvador,BA
+c1910,b1607,10002,Rio de Janeiro,RJ
+c1911,b1014,10000,Sao Paulo,SP
+c1912,b1013,10003,Curitiba,PR
+c1913,b271,10002,Rio de Janeiro,RJ
+c1914,b1718,10003,Curitiba,PR
+c1915,b907,10000,Sao Paulo,SP
+c1916,b885,10001,Salvador,BA
+c1917,b270,10002,Rio de Janeiro,RJ
+c1918,b239,10001,Salvador,BA
+c1919,b548,10001,Salvador,BA
+c1920,b1338,10000,Sao Paulo,SP
+c1921,b1129,10002,Rio de Janeiro,RJ
+c1922,b307,10000,Sao Paulo,SP
+c1923,b820,10001,Salvador,BA
+c1924,b1745,10001,Salvador,BA
+c1925,b812,10003,Curitiba,PR
+c1926,b1163,10001,Salvador,BA
+c1927,b67,10002,Rio de Janeiro,RJ
+c1928,b740,10000,Sao Paulo,SP
+c1929,b974,10000,Sao Paulo,SP
+c1930,b1822,10002,Rio de Janeiro,RJ
+c1931,b1918,10001,Salvador,BA
+c1932,b346,10001,Salvador,BA
+c1933,b125,10003,Curitiba,PR
+c1934,b406,10000,Sao Paulo,SP
+c1935,b1663,10000,Sao Paulo,SP
+c1936,b663,10001,Salvador,BA
+c1937,b1270,10002,Rio de Janeiro,RJ
+c1938,b1496,10003,Curitiba,PR
+c1939,b1182,10000,Sao Paulo,SP
+c1940,b429,10003,Curitiba,PR
+c1941,b495,10000,Sao Paulo,SP
+c1942,b1837,10001,Salvador,BA
+c1943,b1315,10003,Curitiba,PR
+c1944,b1378,10003,Curitiba,PR
+c1945,b1022,10003,Curitiba,PR
+c1946,b1282,10003,Curitiba,PR
+c1947,b1736,10003,Curitiba,PR
+c1948,b589,10001,Salvador,BA
+c1949,b730,10001,Salvador,BA
+c1950,b1233,10003,Curitiba,PR
+c1951,b1059,10003,Curitiba,PR
+c1952,b1934,10000,Sao Paulo,SP
+c1953,b597,10002,Rio de Janeiro,RJ
+c1954,b1479,10001,Salvador,BA
+c1955,b1595,10001,Salvador,BA
+c1956,b322,10003,Curitiba,PR
+c1957,b485,10002,Rio de Janeiro,RJ
+c1958,b1424,10001,Salvador,BA
+c1959,b1680,10000,Sao Paulo,SP
+c1960,b1348,10000,Sao Paulo,SP
+c1961,b184,10001,Salvador,BA
+c1962,b1287,10002,Rio de Janeiro,RJ
+c1963,b12,10001,Salvador,BA
+c1964,b887,10002,Rio de Janeiro,RJ
+c1965,b884,10003,Curitiba,PR
+c1966,b1236,10000,Sao Paulo,SP
+c1967,b608,10002,Rio de Janeiro,RJ
+c1968,b603,10001,Salvador,BA
+c1969,b42,10002,Rio de Janeiro,RJ
+c1970,b585,10003,Curitiba,PR
+c1971,b730,10000,Sao Paulo,SP
+c1972,b493,10000,Sao Paulo,SP
+c1973,b709,10003,Curitiba,PR
+c1974,b1978,10002,Rio de Janeiro,RJ
+c1975,b711,10002,Rio de Janeiro,RJ
+c1976,b17,10001,Salvador,BA
+c1977,b632,10002,Rio de Janeiro,RJ
+c1978,b1650,10002,Rio de Janeiro,RJ
+c1979,b1717,10003,Curitiba,PR
+c1980,b751,10000,Sao Paulo,SP
+c1981,b1898,10001,Salvador,BA
+c1982,b1365,10001,Salvador,BA
+c1983,b993,10001,Salvador,BA
+c1984,b37,10000,Sao Paulo,SP
+c1985,b973,10003,Curitiba,PR
+c1986,b1573,10000,Sao Paulo,SP
+c1987,b1961,10002,Rio de Janeiro,RJ
+c1988,b1846,10001,Salvador,BA
+c1989,b216,10001,Salvador,BA
+c1990,b107,10001,Salvador,BA
+c1991,b1291,10000,Sao Paulo,SP
+c1992,b1961,10002,Rio de Janeiro,RJ
+c1993,b770,10001,Salvador,BA
+c1994,b279,10002,Rio de Janeiro,RJ
+c1995,b679,10000,Sao Paulo,SP
+c1996,b583,10000,Sao Paulo,SP
+c1997,b1715,10001,Salvador,BA
+c1998,b59,10000,Sao Paulo,SP
+c1999,b1630,10001,Salvador,BA
+c2000,b1000,10002,Rio de Janeiro,RJ
+c2001,b1641,10000,Sao Paulo,SP
+c2002,b1388,10001,Salvador,BA
+c2003,b188,10002,Rio de Janeiro,RJ
+c2004,b1885,10003,Curitiba,PR
+c2005,b916,10000,Sao Paulo,SP
+c2006,b1303,10003,Curitiba,PR
+c2007,b1175,10000,Sao Paulo,SP
+c2008,b1959,10000,Sao Paulo,SP
+c2009,b1935,10003,Curitiba,PR
+c2010,b1045,10002,Rio de Janeiro,RJ
+c2011,b564,10002,Rio de Janeiro,RJ
+c2012,b165,10002,Rio de Janeiro,RJ
+c2013,b828,10002,Rio de Janeiro,RJ
+c2014,b53,10001,Salvador,BA
+c2015,b1725,10003,Curitiba,PR
+c2016,b611,10003,Curitiba,PR
+c2017,b1222,10000,Sao Paulo,SP
+c2018,b796,10001,Salvador,BA
+c2019,b1599,10003,Curitiba,PR
+c2020,b404,10000,Sao Paulo,SP
+c2021,b1743,10002,Rio de Janeiro,RJ
+c2022,b1366,10001,Salvador,BA
+c2023,b1990,10000,Sao Paulo,SP
+c2024,b1618,10002,Rio de Janeiro,RJ
+c2025,b432,10002,Rio de Janeiro,RJ
+c2026,b1736,10003,Curitiba,PR
+c2027,b840,10003,Curitiba,PR
+c2028,b964,10000,Sao Paulo,SP
+c2029,b1136,10002,Rio de Janeiro,RJ
+c2030,b239,10002,Rio de Janeiro,RJ
+c2031,b1184,10000,Sao Paulo,SP
+c2032,b459,10003,Curitiba,PR
+c2033,b686,10002,Rio de Janeiro,RJ
+c2034,b890,10002,Rio de Janeiro,RJ
+c2035,b224,10001,Salvador,BA
+c2036,b217,10002,Rio de Janeiro,RJ
+c2037,b293,10001,Salvador,BA
+c2038,b1112,10002,Rio de Janeiro,RJ
+c2039,b1261,10002,Rio de Janeiro,RJ
+c2040,b412,10000,Sao Paulo,SP
+c2041,b529,10002,Rio de Janeiro,RJ
+c2042,b181,10002,Rio de Janeiro,RJ
+c2043,b809,10002,Rio de Janeiro,RJ
+c2044,b1010,10001,Salvador,BA
+c2045,b135,10002,Rio de Janeiro,RJ
+c2046,b789,10001,Salvador,BA
+c2047,b536,10000,Sao Paulo,SP
+c2048,b1523,10000,Sao Paulo,SP
+c2049,b1543,10002,Rio de Janeiro,RJ
+c2050,b777,10001,Salvador,BA
+c2051,b42,10002,Rio de Janeiro,RJ
+c2052,b104,10003,Curitiba,PR
+c2053,b1556,10001,Salvador,BA
+c2054,b1080,10002,Rio de Janeiro,RJ
+c2055,b1374,10003,Curitiba,PR
+c2056,b1055,10000,Sao Paulo,SP
+c2057,b621,10003,Curitiba,PR
+c2058,b768,10001,Salvador,BA
+c2059,b199,10002,Rio de Janeiro,RJ
+c2060,b1746,10000,Sao Paulo,SP
+c2061,b944,10001,Salvador,BA
+c2062,b1593,10003,Curitiba,PR
+c2063,b654,10003,Curitiba,PR
+c2064,b107,10002,Rio de Janeiro,RJ
+c2065,b914,10000,Sao Paulo,SP
+c2066,b1884,10000,Sao Paulo,SP
+c2067,b1106,10001,Salvador,BA
+c2068,b1202,10003,Curitiba,PR
+c2069,b1505,10001,Salvador,BA
+c2070,b1833,10000,Sao Paulo,SP
+c2071,b27,10000,Sao Paulo,SP
+c2072,b1167,10001,Salvador,BA
+c2073,b323,10000,Sao Paulo,SP
+c2074,b519,10001,Salvador,BA
+c2075,b770,10003,Curitiba,PR
+c2076,b1726,10000,Sao Paulo,SP
+c2077,b1069,10003,Curitiba,PR
+c2078,b1795,10003,Curitiba,PR
+c2079,b892,10001,Salvador,BA
+c2080,b423,10003,Curitiba,PR
+c2081,b1839,10001,Salvador,BA
+c2082,b924,10000,Sao Paulo,SP
+c2083,b1448,10003,Curitiba,PR
+c2084,b643,10003,Curitiba,PR
+c2085,b1733,10001,Salvador,BA
+c2086,b31,10000,Sao Paulo,SP
+c2087,b1939,10000,Sao Paulo,SP
+c2088,b1055,10000,Sao Paulo,SP
+c2089,b405,10000,Sao Paulo,SP
+c2090,b188,10001,Salvador,BA
+c2091,b1211,10002,Rio de Janeiro,RJ
+c2092,b1287,10002,Rio de Janeiro,RJ
+c2093,b803,10000,Sao Paulo,SP
+c2094,b1260,10002,Rio de Janeiro,RJ
+c2095,b851,10001,Salvador,BA
+c2096,b1964,10002,Rio de Janeiro,RJ
+c2097,b1558,10003,Curitiba,PR
+c2098,b1136,10001,Salvador,BA
+c2099,b1579,10002,Rio de Janeiro,RJ
+c2100,b1691,10000,Sao Paulo,SP
+c2101,b244,10002,Rio de Janeiro,RJ
+c2102,b521,10002,Rio de Janeiro,RJ
+c2103,b1333,10002,Rio de Janeiro,RJ
+c2104,b401,10001,Salvador,BA
+c2105,b1512,10002,Rio de Janeiro,RJ
+c2106,b501,10003,Curitiba,PR
+c2107,b1736,10002,Rio de Janeiro,RJ
+c2108,b521,10001,Salvador,BA
+c2109,b629,10003,Curitiba,PR
+c2110,b822,10001,Salvador,BA
+c2111,b1205,10001,Salvador,BA
+c2112,b1605,10001,Salvador,BA
+c2113,b935,10002,Rio de Janeiro,RJ
+c2114,b1930,10000,Sao Paulo,SP
+c2115,b1878,10001,Salvador,BA
+c2116,b1638,10003,Curitiba,PR
+c2117,b1366,10001,Salvador,BA
+c2118,b813,10001,Salvador,BA
+c2119,b301,10001,Salvador,BA
+c2120,b1395,10000,Sao Paulo,SP
+c2121,b3,10002,Rio de Janeiro,RJ
+c2122,b523,10002,Rio de Janeiro,RJ
+c2123,b1859,10001,Salvador,BA
+c2124,b1274,10000,Sao Paulo,SP
+c2125,b1773,10001,Salvador,BA
+c2126,b503,10000,Sao Paulo,SP
+c2127,b90,10000,Sao Paulo,SP
+c2128,b462,10001,Salvador,BA
+c2129,b1935,10003,Curitiba,PR
+c2130,b773,10000,Sao Paulo,SP
+c2131,b117,10003,Curitiba,PR
+c2132,b1134,10003,Curitiba,PR
+c2133,b607,10003,Curitiba,PR
+c2134,b900,10000,Sao Paulo,SP
+c2135,b1509,10001,Salvador,BA
+c2136,b1701,10003,Curitiba,PR
+c2137,b1743,10000,Sao Paulo,SP
+c2138,b1095,10000,Sao Paulo,SP
+c2139,b902,10001,Salvador,BA
+c2140,b1467,10003,Curitiba,PR
+c2141,b1325,10001,Salvador,BA
+c2142,b895,10001,Salvador,BA
+c2143,b622,10002,Rio de Janeiro,RJ
+c2144,b1950,10003,Curitiba,PR
+c2145,b1806,10001,Salvador,BA
+c2146,b1599,10002,Rio de Janeiro,RJ
+c2147,b912,10002,Rio de Janeiro,RJ
+c2148,b607,10003,Curitiba,PR
+c2149,b1119,10003,Curitiba,PR
+c2150,b524,10001,Salvador,BA
+c2151,b1039,10003,Curitiba,PR
+c2152,b894,10003,Curitiba,PR
+c2153,b1504,10002,Rio de Janeiro,RJ
+c2154,b995,10003,Curitiba,PR
+c2155,b544,10002,Rio de Janeiro,RJ
+c2156,b632,10002,Rio de Janeiro,RJ
+c2157,b1744,10003,Curitiba,PR
+c2158,b126,10000,Sao Paulo,SP
+c2159,b976,10000,Sao Paulo,SP
+c2160,b216,10002,Rio de Janeiro,RJ
+c2161,b1568,10003,Curitiba,PR
+c2162,b1427,10002,Rio de Janeiro,RJ
+c2163,b1347,10001,Salvador,BA
+c2164,b1051,10001,Salvador,BA
+c2165,b1417,10001,Salvador,BA
+c2166,b1956,10003,Curitiba,PR
+c2167,b368,10003,Curitiba,PR
+c2168,b733,10003,Curitiba,PR
+c2169,b1098,10000,Sao Paulo,SP
+c2170,b947,10003,Curitiba,PR
+c2171,b1236,10002,Rio de Janeiro,RJ
+c2172,b370,10000,Sao Paulo,SP
+c2173,b93,10001,Salvador,BA
+c2174,b1593,10000,Sao Paulo,SP
+c2175,b1738,10001,Salvador,BA
+c2176,b418,10002,Rio de Janeiro,RJ
+c2177,b620,10002,Rio de Janeiro,RJ
+c2178,b892,10001,Salvador,BA
+c2179,b983,10001,Salvador,BA
+c2180,b1693,10002,Rio de Janeiro,RJ
+c2181,b1147,10001,Salvador,BA
+c2182,b236,10001,Salvador,BA
+c2183,b406,10002,Rio de Janeiro,RJ
+c2184,b1309,10003,Curitiba,PR
+c2185,b1889,10000,Sao Paulo,SP
+c2186,b1800,10000,Sao Paulo,SP
+c2187,b898,10003,Curitiba,PR
+c2188,b1161,10000,Sao Paulo,SP
+c2189,b790,10000,Sao Paulo,SP
+c2190,b1790,10003,Curitiba,PR
+c2191,b1877,10003,Curitiba,PR
+c2192,b1313,10000,Sao Paulo,SP
+c2193,b684,10002,Rio de Janeiro,RJ
+c2194,b1306,10001,Salvador,BA
+c2195,b785,10003,Curitiba,PR
+c2196,b386,10001,Salvador,BA
+c2197,b1284,10001,Salvador,BA
+c2198,b1972,10003,Curitiba,PR
+c2199,b979,10002,Rio de Janeiro,RJ
+c2200,b1574,10002,Rio de Janeiro,RJ
+c2201,b1433,10000,Sao Paulo,SP
+c2202,b1654,10000,Sao Paulo,SP
+c2203,b500,10002,Rio de Janeiro,RJ
+c2204,b1319,10001,Salvador,BA
+c2205,b476,10000,Sao Paulo,SP
+c2206,b1174,10003,Curitiba,PR
+c2207,b993,10002,Rio de Janeiro,RJ
+c2208,b1854,10002,Rio de Janeiro,RJ
+c2209,b71,10003,Curitiba,PR
+c2210,b1870,10003,Curitiba,PR
+c2211,b1893,10001,Salvador,BA
+c2212,b1410,10001,Salvador,BA
+c2213,b739,10002,Rio de Janeiro,RJ
+c2214,b602,10001,Salvador,BA
+c2215,b1207,10003,Curitiba,PR
+c2216,b1810,10000,Sao Paulo,SP
+c2217,b347,10002,Rio de Janeiro,RJ
+c2218,b1631,10002,Rio de Janeiro,RJ
+c2219,b1853,10002,Rio de Janeiro,RJ
+c2220,b752,10000,Sao Paulo,SP
+c2221,b408,10001,Salvador,BA
+c2222,b1173,10003,Curitiba,PR
+c2223,b996,10002,Rio de Janeiro,RJ
+c2224,b1156,10003,Curitiba,PR
+c2225,b555,10000,Sao Paulo,SP
+c2226,b195,10000,Sao Paulo,SP
+c2227,b1492,10002,Rio de Janeiro,RJ
+c2228,b1060,10002,Rio de Janeiro,RJ
+c2229,b384,10000,Sao Paulo,SP
+c2230,b1016,10002,Rio de Janeiro,RJ
+c2231,b1876,10001,Salvador,BA
+c2232,b1093,10001,Salvador,BA
+c2233,b822,10001,Salvador,BA
+c2234,b920,10002,Rio de Janeiro,RJ
+c2235,b1609,10000,Sao Paulo,SP
+c2236,b1046,10000,Sao Paulo,SP
+c2237,b1988,10001,Salvador,BA
+c2238,b994,10003,Curitiba,PR
+c2239,b1065,10002,Rio de Janeiro,RJ
+c2240,b1587,10000,Sao Paulo,SP
+c2241,b404,10003,Curitiba,PR
+c2242,b1488,10000,Sao Paulo,SP
+c2243,b1047,10001,Salvador,BA
+c2244,b461,10002,Rio de Janeiro,RJ
+c2245,b146,10002,Rio de Janeiro,RJ
+c2246,b442,10000,Sao Paulo,SP
+c2247,b1158,10003,Curitiba,PR
+c2248,b974,10000,Sao Paulo,SP
+c2249,b1533,10003,Curitiba,PR
+c2250,b99,10001,Salvador,BA
+c2251,b1957,10003,Curitiba,PR
+c2252,b359,10002,Rio de Janeiro,RJ
+c2253,b1291,10000,Sao Paulo,SP
+c2254,b1253,10000,Sao Paulo,SP
+c2255,b147,10001,Salvador,BA
+c2256,b843,10001,Salvador,BA
+c2257,b508,10001,Salvador,BA
+c2258,b724,10003,Curitiba,PR
+c2259,b688,10002,Rio de Janeiro,RJ
+c2260,b681,10000,Sao Paulo,SP
+c2261,b1201,10001,Salvador,BA
+c2262,b1102,10001,Salvador,BA
+c2263,b1680,10001,Salvador,BA
+c2264,b127,10003,Curitiba,PR
+c2265,b641,10003,Curitiba,PR
+c2266,b1433,10003,Curitiba,PR
+c2267,b1027,10000,Sao Paulo,SP
+c2268,b1534,10002,Rio de Janeiro,RJ
+c2269,b1600,10002,Rio de Janeiro,RJ
+c2270,b200,10002,Rio de Janeiro,RJ
+c2271,b706,10003,Curitiba,PR
+c2272,b857,10002,Rio de Janeiro,RJ
+c2273,b1521,10000,Sao Paulo,SP
+c2274,b151,10002,Rio de Janeiro,RJ
+c2275,b1302,10001,Salvador,BA
+c2276,b282,10000,Sao Paulo,SP
+c2277,b699,10000,Sao Paulo,SP
+c2278,b1841,10002,Rio de Janeiro,RJ
+c2279,b1901,10000,Sao Paulo,SP
+c2280,b1069,10000,Sao Paulo,SP
+c2281,b699,10002,Rio de Janeiro,RJ
+c2282,b207,10001,Salvador,BA
+c2283,b1913,10001,Salvador,BA
+c2284,b699,10001,Salvador,BA
+c2285,b1334,10001,Salvador,BA
+c2286,b1318,10001,Salvador,BA
+c2287,b870,10001,Salvador,BA
+c2288,b56,10002,Rio de Janeiro,RJ
+c2289,b1715,10003,Curitiba,PR
+c2290,b1728,10000,Sao Paulo,SP
+c2291,b1168,10000,Sao Paulo,SP
+c2292,b1044,10003,Curitiba,PR
+c2293,b1457,10001,Salvador,BA
+c2294,b360,10002,Rio de Janeiro,RJ
+c2295,b1528,10000,Sao Paulo,SP
+c2296,b750,10000,Sao Paulo,SP
+c2297,b1230,10002,Rio de Janeiro,RJ
+c2298,b102,10002,Rio de Janeiro,RJ
+c2299,b1998,10000,Sao Paulo,SP
+c2300,b1970,10003,Curitiba,PR
+c2301,b95,10001,Salvador,BA
+c2302,b1043,10000,Sao Paulo,SP
+c2303,b919,10001,Salvador,BA
+c2304,b1946,10001,Salvador,BA
+c2305,b1802,10001,Salvador,BA
+c2306,b1214,10002,Rio de Janeiro,RJ
+c2307,b799,10003,Curitiba,PR
+c2308,b1188,10003,Curitiba,PR
+c2309,b495,10003,Curitiba,PR
+c2310,b1008,10000,Sao Paulo,SP
+c2311,b753,10003,Curitiba,PR
+c2312,b654,10003,Curitiba,PR
+c2313,b1617,10000,Sao Paulo,SP
+c2314,b1357,10000,Sao Paulo,SP
+c2315,b1101,10002,Rio de Janeiro,RJ
+c2316,b533,10003,Curitiba,PR
+c2317,b1649,10000,Sao Paulo,SP
+c2318,b1091,10003,Curitiba,PR
+c2319,b903,10003,Curitiba,PR
+c2320,b1947,10002,Rio de Janeiro,RJ
+c2321,b1388,10001,Salvador,BA
+c2322,b52,10002,Rio de Janeiro,RJ
+c2323,b398,10001,Salvador,BA
+c2324,b114,10000,Sao Paulo,SP
+c2325,b1244,10001,Salvador,BA
+c2326,b257,10002,Rio de Janeiro,RJ
+c2327,b1322,10003,Curitiba,PR
+c2328,b178,10000,Sao Paulo,SP
+c2329,b1806,10003,Curitiba,PR
+c2330,b1236,10000,Sao Paulo,SP
+c2331,b1124,10001,Salvador,BA
+c2332,b1135,10003,Curitiba,PR
+c2333,b1550,10000,Sao Paulo,SP
+c2334,b1986,10002,Rio de Janeiro,RJ
+c2335,b1967,10003,Curitiba,PR
+c2336,b1250,10000,Sao Paulo,SP
+c2337,b1744,10001,Salvador,BA
+c2338,b750,10003,Curitiba,PR
+c2339,b513,10003,Curitiba,PR
+c2340,b1902,10003,Curitiba,PR
+c2341,b331,10002,Rio de Janeiro,RJ
+c2342,b1207,10000,Sao Paulo,SP
+c2343,b1840,10001,Salvador,BA
+c2344,b1808,10003,Curitiba,PR
+c2345,b516,10001,Salvador,BA
+c2346,b1061,10002,Rio de Janeiro,RJ
+c2347,b1143,10003,Curitiba,PR
+c2348,b180,10002,Rio de Janeiro,RJ
+c2349,b1193,10000,Sao Paulo,SP
+c2350,b1298,10001,Salvador,BA
+c2351,b1813,10000,Sao Paulo,SP
+c2352,b1816,10000,Sao Paulo,SP
+c2353,b896,10001,Salvador,BA
+c2354,b910,10003,Curitiba,PR
+c2355,b1732,10002,Rio de Janeiro,RJ
+c2356,b1773,10003,Curitiba,PR
+c2357,b1763,10002,Rio de Janeiro,RJ
+c2358,b985,10003,Curitiba,PR
+c2359,b616,10000,Sao Paulo,SP
+c2360,b57,10000,Sao Paulo,SP
+c2361,b86,10000,Sao Paulo,SP
+c2362,b1769,10003,Curitiba,PR
+c2363,b903,10001,Salvador,BA
+c2364,b132,10001,Salvador,BA
+c2365,b1427,10001,Salvador,BA
+c2366,b158,10000,Sao Paulo,SP
+c2367,b11,10001,Salvador,BA
+c2368,b585,10000,Sao Paulo,SP
+c2369,b1544,10000,Sao Paulo,SP
+c2370,b662,10003,Curitiba,PR
+c2371,b1915,10003,Curitiba,PR
+c2372,b986,10001,Salvador,BA
+c2373,b1463,10003,Curitiba,PR
+c2374,b1502,10001,Salvador,BA
+c2375,b28,10003,Curitiba,PR
+c2376,b1231,10003,Curitiba,PR
+c2377,b1662,10000,Sao Paulo,SP
+c2378,b99,10002,Rio de Janeiro,RJ
+c2379,b1019,10002,Rio de Janeiro,RJ
+c2380,b1461,10002,Rio de Janeiro,RJ
+c2381,b979,10002,Rio de Janeiro,RJ
+c2382,b112,10000,Sao Paulo,SP
+c2383,b1107,10000,Sao Paulo,SP
+c2384,b1713,10001,Salvador,BA
+c2385,b1881,10002,Rio de Janeiro,RJ
+c2386,b644,10001,Salvador,BA
+c2387,b1621,10001,Salvador,BA
+c2388,b408,10003,Curitiba,PR
+c2389,b472,10000,Sao Paulo,SP
+c2390,b1863,10003,Curitiba,PR
+c2391,b1590,10000,Sao Paulo,SP
+c2392,b976,10003,Curitiba,PR
+c2393,b595,10003,Curitiba,PR
+c2394,b103,10000,Sao Paulo,SP
+c2395,b936,10001,Salvador,BA
+c2396,b1121,10003,Curitiba,PR
+c2397,b838,10002,Rio de Janeiro,RJ
+c2398,b1484,10000,Sao Paulo,SP
+c2399,b1989,10002,Rio de Janeiro,RJ
+c2400,b902,10001,Salvador,BA
+c2401,b482,10000,Sao Paulo,SP
+c2402,b1101,10001,Salvador,BA
+c2403,b1689,10002,Rio de Janeiro,RJ
+c2404,b1241,10003,Curitiba,PR
+c2405,b1897,10002,Rio de Janeiro,RJ
+c2406,b1350,10002,Rio de Janeiro,RJ
+c2407,b619,10001,Salvador,BA
+c2408,b1191,10001,Salvador,BA
+c2409,b1313,10003,Curitiba,PR
+c2410,b94,10000,Sao Paulo,SP
+c2411,b1217,10001,Salvador,BA
+c2412,b550,10002,Rio de Janeiro,RJ
+c2413,b56,10002,Rio de Janeiro,RJ
+c2414,b1309,10003,Curitiba,PR
+c2415,b478,10001,Salvador,BA
+c2416,b845,10002,Rio de Janeiro,RJ
+c2417,b263,10002,Rio de Janeiro,RJ
+c2418,b1984,10002,Rio de Janeiro,RJ
+c2419,b582,10002,Rio de Janeiro,RJ
+c2420,b908,10001,Salvador,BA
+c2421,b1271,10002,Rio de Janeiro,RJ
+c2422,b287,10003,Curitiba,PR
+c2423,b20,10001,Salvador,BA
+c2424,b1364,10002,Rio de Janeiro,RJ
+c2425,b1357,10002,Rio de Janeiro,RJ
+c2426,b995,10001,Salvador,BA
+c2427,b106,10000,Sao Paulo,SP
+c2428,b1478,10001,Salvador,BA
+c2429,b413,10000,Sao Paulo,SP
+c2430,b246,10002,Rio de Janeiro,RJ
+c2431,b1827,10000,Sao Paulo,SP
+c2432,b568,10002,Rio de Janeiro,RJ
+c2433,b297,10001,Salvador,BA
+c2434,b1667,10000,Sao Paulo,SP
+c2435,b1742,10000,Sao Paulo,SP
+c2436,b142,10003,Curitiba,PR
+c2437,b363,10000,Sao Paulo,SP
+c2438,b1932,10002,Rio de Janeiro,RJ
+c2439,b1429,10003,Curitiba,PR
+c2440,b1595,10001,Salvador,BA
+c2441,b1375,10002,Rio de Janeiro,RJ
+c2442,b362,10002,Rio de Janeiro,RJ
+c2443,b1381,10003,Curitiba,PR
+c2444,b534,10002,Rio de Janeiro,RJ
+c2445,b1807,10002,Rio de Janeiro,RJ
+c2446,b831,10000,Sao Paulo,SP
+c2447,b1518,10001,Salvador,BA
+c2448,b504,10000,Sao Paulo,SP
+c2449,b1147,10002,Rio de Janeiro,RJ
+c2450,b1092,10002,Rio de Janeiro,RJ
+c2451,b962,10000,Sao Paulo,SP
+c2452,b281,10003,Curitiba,PR
+c2453,b907,10003,Curitiba,PR
+c2454,b1450,10000,Sao Paulo,SP
+c2455,b1996,10000,Sao Paulo,SP
+c2456,b92,10002,Rio de Janeiro,RJ
+c2457,b1813,10001,Salvador,BA
+c2458,b937,10003,Curitiba,PR
+c2459,b1439,10000,Sao Paulo,SP
+c2460,b453,10001,Salvador,BA
+c2461,b1644,10001,Salvador,BA
+c2462,b1,10003,Curitiba,PR
+c2463,b735,10003,Curitiba,PR
+c2464,b1745,10002,Rio de Janeiro,RJ
+c2465,b1999,10001,Salvador,BA
+c2466,b916,10002,Rio de Janeiro,RJ
+c2467,b943,10001,Salvador,BA
+c2468,b762,10003,Curitiba,PR
+c2469,b191,10000,Sao Paulo,SP
+c2470,b1058,10002,Rio de Janeiro,RJ
+c2471,b1968,10002,Rio de Janeiro,RJ
+c2472,b1678,10002,Rio de Janeiro,RJ
+c2473,b814,10003,Curitiba,PR
+c2474,b1440,10001,Salvador,BA
+c2475,b35,10001,Salvador,BA
+c2476,b1609,10001,Salvador,BA
+c2477,b1924,10002,Rio de Janeiro,RJ
+c2478,b663,10002,Rio de Janeiro,RJ
+c2479,b750,10002,Rio de Janeiro,RJ
+c2480,b969,10003,Curitiba,PR
+c2481,b1068,10002,Rio de Janeiro,RJ
+c2482,b1261,10001,Salvador,BA
+c2483,b153,10002,Rio de Janeiro,RJ
+c2484,b20,10002,Rio de Janeiro,RJ
+c2485,b1068,10003,Curitiba,PR
+c2486,b400,10001,Salvador,BA
+c2487,b140,10003,Curitiba,PR
+c2488,b273,10001,Salvador,BA
+c2489,b923,10003,Curitiba,PR
+c2490,b1200,10001,Salvador,BA
+c2491,b541,10002,Rio de Janeiro,RJ
+c2492,b281,10001,Salvador,BA
+c2493,b1120,10003,Curitiba,PR
+c2494,b374,10003,Curitiba,PR
+c2495,b60,10002,Rio de Janeiro,RJ
+c2496,b18,10001,Salvador,BA
+c2497,b713,10001,Salvador,BA
+c2498,b1245,10002,Rio de Janeiro,RJ
+c2499,b651,10002,Rio de Janeiro,RJ
+c2500,b1560,10003,Curitiba,PR
+c2501,b1380,10002,Rio de Janeiro,RJ
+c2502,b668,10000,Sao Paulo,SP
+c2503,b558,10002,Rio de Janeiro,RJ
+c2504,b477,10003,Curitiba,PR
+c2505,b39,10001,Salvador,BA
+c2506,b173,10000,Sao Paulo,SP
+c2507,b546,10002,Rio de Janeiro,RJ
+c2508,b927,10002,Rio de Janeiro,RJ
+c2509,b421,10002,Rio de Janeiro,RJ
+c2510,b956,10002,Rio de Janeiro,RJ
+c2511,b1821,10002,Rio de Janeiro,RJ
+c2512,b475,10002,Rio de Janeiro,RJ
+c2513,b709,10002,Rio de Janeiro,RJ
+c2514,b560,10000,Sao Paulo,SP
+c2515,b1379,10003,Curitiba,PR
+c2516,b654,10000,Sao Paulo,SP
+c2517,b241,10001,Salvador,BA
+c2518,b1411,10002,Rio de Janeiro,RJ
+c2519,b1973,10003,Curitiba,PR
+c2520,b466,10000,Sao Paulo,SP
+c2521,b1561,10002,Rio de Janeiro,RJ
+c2522,b25,10003,Curitiba,PR
+c2523,b1740,10002,Rio de Janeiro,RJ
+c2524,b560,10003,Curitiba,PR
+c2525,b1674,10000,Sao Paulo,SP
+c2526,b601,10003,Curitiba,PR
+c2527,b422,10002,Rio de Janeiro,RJ
+c2528,b717,10000,Sao Paulo,SP
+c2529,b866,10001,Salvador,BA
+c2530,b1704,10001,Salvador,BA
+c2531,b1196,10002,Rio de Janeiro,RJ
+c2532,b1272,10002,Rio de Janeiro,RJ
+c2533,b1917,10002,Rio de Janeiro,RJ
+c2534,b121,10001,Salvador,BA
+c2535,b127,10001,Salvador,BA
+c2536,b531,10000,Sao Paulo,SP
+c2537,b995,10002,Rio de Janeiro,RJ
+c2538,b1214,10003,Curitiba,PR
+c2539,b1958,10003,Curitiba,PR
+c2540,b1327,10003,Curitiba,PR
+c2541,b579,10000,Sao Paulo,SP
+c2542,b1012,10003,Curitiba,PR
+c2543,b825,10002,Rio de Janeiro,RJ
+c2544,b1348,10001,Salvador,BA
+c2545,b679,10000,Sao Paulo,SP
+c2546,b523,10002,Rio de Janeiro,RJ
+c2547,b766,10003,Curitiba,PR
+c2548,b1936,10003,Curitiba,PR
+c2549,b607,10000,Sao Paulo,SP
+c2550,b298,10003,Curitiba,PR
+c2551,b1842,10002,Rio de Janeiro,RJ
+c2552,b778,10000,Sao Paulo,SP
+c2553,b768,10000,Sao Paulo,SP
+c2554,b1818,10001,Salvador,BA
+c2555,b137,10001,Salvador,BA
+c2556,b339,10000,Sao Paulo,SP
+c2557,b692,10001,Salvador,BA
+c2558,b1022,10003,Curitiba,PR
+c2559,b1977,10002,Rio de Janeiro,RJ
+c2560,b1226,10002,Rio de Janeiro,RJ
+c2561,b1537,10002,Rio de Janeiro,RJ
+c2562,b1623,10001,Salvador,BA
+c2563,b1843,10002,Rio de Janeiro,RJ
+c2564,b297,10003,Curitiba,PR
+c2565,b276,10001,Salvador,BA
+c2566,b145,10001,Salvador,BA
+c2567,b664,10001,Salvador,BA
+c2568,b1161,10000,Sao Paulo,SP
+c2569,b1397,10002,Rio de Janeiro,RJ
+c2570,b316,10001,Salvador,BA
+c2571,b1994,10002,Rio de Janeiro,RJ
+c2572,b973,10001,Salvador,BA
+c2573,b1163,10001,Salvador,BA
+c2574,b496,10003,Curitiba,PR
+c2575,b1124,10003,Curitiba,PR
+c2576,b1652,10003,Curitiba,PR
+c2577,b435,10002,Rio de Janeiro,RJ
+c2578,b617,10003,Curitiba,PR
+c2579,b1250,10001,Salvador,BA
+c2580,b1840,10001,Salvador,BA
+c2581,b86,10003,Curitiba,PR
+c2582,b1374,10002,Rio de Janeiro,RJ
+c2583,b919,10001,Salvador,BA
+c2584,b1510,10000,Sao Paulo,SP
+c2585,b963,10002,Rio de Janeiro,RJ
+c2586,b720,10001,Salvador,BA
+c2587,b1575,10001,Salvador,BA
+c2588,b213,10001,Salvador,BA
+c2589,b875,10000,Sao Paulo,SP
+c2590,b344,10000,Sao Paulo,SP
+c2591,b10,10002,Rio de Janeiro,RJ
+c2592,b602,10000,Sao Paulo,SP
+c2593,b1385,10002,Rio de Janeiro,RJ
+c2594,b1768,10003,Curitiba,PR
+c2595,b758,10002,Rio de Janeiro,RJ
+c2596,b1511,10003,Curitiba,PR
+c2597,b783,10003,Curitiba,PR
+c2598,b971,10002,Rio de Janeiro,RJ
+c2599,b565,10003,Curitiba,PR
+c2600,b724,10003,Curitiba,PR
+c2601,b178,10002,Rio de Janeiro,RJ
+c2602,b714,10002,Rio de Janeiro,RJ
+c2603,b533,10003,Curitiba,PR
+c2604,b1412,10001,Salvador,BA
+c2605,b1841,10000,Sao Paulo,SP
+c2606,b16,10000,Sao Paulo,SP
+c2607,b1372,10003,Curitiba,PR
+c2608,b1559,10000,Sao Paulo,SP
+c2609,b1008,10003,Curitiba,PR
+c2610,b930,10002,Rio de Janeiro,RJ
+c2611,b217,10003,Curitiba,PR
+c2612,b1616,10000,Sao Paulo,SP
+c2613,b1599,10001,Salvador,BA
+c2614,b1494,10000,Sao Paulo,SP
+c2615,b1605,10000,Sao Paulo,SP
+c2616,b370,10002,Rio de Janeiro,RJ
+c2617,b1105,10000,Sao Paulo,SP
+c2618,b277,10002,Rio de Janeiro,RJ
+c2619,b1123,10001,Salvador,BA
+c2620,b1855,10001,Salvador,BA
+c2621,b935,10003,Curitiba,PR
+c2622,b1219,10001,Salvador,BA
+c2623,b1294,10002,Rio de Janeiro,RJ
+c2624,b452,10002,Rio de Janeiro,RJ
+c2625,b1604,10001,Salvador,BA
+c2626,b1430,10001,Salvador,BA
+c2627,b552,10003,Curitiba,PR
+c2628,b256,10000,Sao Paulo,SP
+c2629,b920,10003,Curitiba,PR
+c2630,b1489,10003,Curitiba,PR
+c2631,b535,10000,Sao Paulo,SP
+c2632,b968,10000,Sao Paulo,SP
+c2633,b1573,10000,Sao Paulo,SP
+c2634,b798,10003,Curitiba,PR
+c2635,b841,10003,Curitiba,PR
+c2636,b556,10001,Salvador,BA
+c2637,b1349,10000,Sao Paulo,SP
+c2638,b271,10003,Curitiba,PR
+c2639,b928,10003,Curitiba,PR
+c2640,b413,10002,Rio de Janeiro,RJ
+c2641,b1648,10003,Curitiba,PR
+c2642,b1063,10000,Sao Paulo,SP
+c2643,b1731,10000,Sao Paulo,SP
+c2644,b1660,10003,Curitiba,PR
+c2645,b1710,10001,Salvador,BA
+c2646,b1792,10000,Sao Paulo,SP
+c2647,b836,10002,Rio de Janeiro,RJ
+c2648,b823,10003,Curitiba,PR
+c2649,b367,10000,Sao Paulo,SP
+c2650,b686,10000,Sao Paulo,SP
+c2651,b1879,10003,Curitiba,PR
+c2652,b121,10001,Salvador,BA
+c2653,b1624,10000,Sao Paulo,SP
+c2654,b1371,10003,Curitiba,PR
+c2655,b1975,10001,Salvador,BA
+c2656,b353,10003,Curitiba,PR
+c2657,b309,10003,Curitiba,PR
+c2658,b64,10000,Sao Paulo,SP
+c2659,b153,10002,Rio de Janeiro,RJ
+c2660,b607,10002,Rio de Janeiro,RJ
+c2661,b1722,10001,Salvador,BA
+c2662,b1205,10000,Sao Paulo,SP
+c2663,b1774,10000,Sao Paulo,SP
+c2664,b1270,10003,Curitiba,PR
+c2665,b1998,10003,Curitiba,PR
+c2666,b1475,10000,Sao Paulo,SP
+c2667,b24,10003,Curitiba,PR
+c2668,b536,10002,Rio de Janeiro,RJ
+c2669,b983,10001,Salvador,BA
+c2670,b1505,10001,Salvador,BA
+c2671,b1395,10002,Rio de Janeiro,RJ
+c2672,b392,10002,Rio de Janeiro,RJ
+c2673,b192,10003,Curitiba,PR
+c2674,b1029,10002,Rio de Janeiro,RJ
+c2675,b458,10000,Sao Paulo,SP
+c2676,b559,10002,Rio de Janeiro,RJ
+c2677,b1035,10002,Rio de Janeiro,RJ
+c2678,b905,10002,Rio de Janeiro,RJ
+c2679,b393,10003,Curitiba,PR
+c2680,b1363,10000,Sao Paulo,SP
+c2681,b590,10001,Salvador,BA
+c2682,b1352,10000,Sao Paulo,SP
+c2683,b744,10001,Salvador,BA
+c2684,b1767,10001,Salvador,BA
+c2685,b1765,10001,Salvador,BA
+c2686,b1581,10003,Curitiba,PR
+c2687,b451,10002,Rio de Janeiro,RJ
+c2688,b441,10003,Curitiba,PR
+c2689,b95,10001,Salvador,BA
+c2690,b1932,10002,Rio de Janeiro,RJ
+c2691,b901,10000,Sao Paulo,SP
+c2692,b626,10002,Rio de Janeiro,RJ
+c2693,b1139,10000,Sao Paulo,SP
+c2694,b800,10003,Curitiba,PR
+c2695,b291,10001,Salvador,BA
+c2696,b336,10002,Rio de Janeiro,RJ
+c2697,b973,10001,Salvador,BA
+c2698,b817,10003,Curitiba,PR
+c2699,b928,10000,Sao Paulo,SP
+c2700,b1243,10000,Sao Paulo,SP
+c2701,b1621,10000,Sao Paulo,SP
+c2702,b648,10001,Salvador,BA
+c2703,b393,10000,Sao Paulo,SP
+c2704,b728,10000,Sao Paulo,SP
+c2705,b1049,10000,Sao Paulo,SP
+c2706,b1069,10003,Curitiba,PR
+c2707,b883,10000,Sao Paulo,SP
+c2708,b1151,10001,Salvador,BA
+c2709,b508,10002,Rio de Janeiro,RJ
+c2710,b593,10002,Rio de Janeiro,RJ
+c2711,b1450,10001,Salvador,BA
+c2712,b977,10002,Rio de Janeiro,RJ
+c2713,b1543,10001,Salvador,BA
+c2714,b1063,10001,Salvador,BA
+c2715,b1179,10001,Salvador,BA
+c2716,b1471,10000,Sao Paulo,SP
+c2717,b896,10002,Rio de Janeiro,RJ
+c2718,b1487,10003,Curitiba,PR
+c2719,b1673,10000,Sao Paulo,SP
+c2720,b312,10002,Rio de Janeiro,RJ
+c2721,b1450,10000,Sao Paulo,SP
+c2722,b903,10003,Curitiba,PR
+c2723,b1789,10001,Salvador,BA
+c2724,b985,10003,Curitiba,PR
+c2725,b1890,10002,Rio de Janeiro,RJ
+c2726,b1411,10001,Salvador,BA
+c2727,b1045,10000,Sao Paulo,SP
+c2728,b1408,10003,Curitiba,PR
+c2729,b1779,10001,Salvador,BA
+c2730,b1240,10001,Salvador,BA
+c2731,b1162,10000,Sao Paulo,SP
+c2732,b1709,10000,Sao Paulo,SP
+c2733,b244,10003,Curitiba,PR
+c2734,b1020,10002,Rio de Janeiro,RJ
+c2735,b8,10000,Sao Paulo,SP
+c2736,b356,10003,Curitiba,PR
+c2737,b598,10001,Salvador,BA
+c2738,b487,10002,Rio de Janeiro,RJ
+c2739,b1856,10001,Salvador,BA
+c2740,b747,10003,Curitiba,PR
+c2741,b1065,10002,Rio de Janeiro,RJ
+c2742,b102,10001,Salvador,BA
+c2743,b1896,10000,Sao Paulo,SP
+c2744,b931,10000,Sao Paulo,SP
+c2745,b1708,10000,Sao Paulo,SP
+c2746,b1251,10002,Rio de Janeiro,RJ
+c2747,b934,10002,Rio de Janeiro,RJ
+c2748,b990,10003,Curitiba,PR
+c2749,b1124,10003,Curitiba,PR
+c2750,b402,10000,Sao Paulo,SP
+c2751,b557,10003,Curitiba,PR
+c2752,b1109,10003,Curitiba,PR
+c2753,b562,10000,Sao Paulo,SP
+c2754,b900,10001,Salvador,BA
+c2755,b212,10003,Curitiba,PR
+c2756,b645,10002,Rio de Janeiro,RJ
+c2757,b679,10002,Rio de Janeiro,RJ
+c2758,b1958,10003,Curitiba,PR
+c2759,b1082,10001,Salvador,BA
+c2760,b194,10002,Rio de Janeiro,RJ
+c2761,b1533,10001,Salvador,BA
+c2762,b332,10002,Rio de Janeiro,RJ
+c2763,b88,10001,Salvador,BA
+c2764,b72,10001,Salvador,BA
+c2765,b1048,10000,Sao Paulo,SP
+c2766,b622,10001,Salvador,BA
+c2767,b321,10000,Sao Paulo,SP
+c2768,b1916,10002,Rio de Janeiro,RJ
+c2769,b1386,10000,Sao Paulo,SP
+c2770,b1118,10002,Rio de Janeiro,RJ
+c2771,b1057,10002,Rio de Janeiro,RJ
+c2772,b1962,10000,Sao Paulo,SP
+c2773,b651,10000,Sao Paulo,SP
+c2774,b46,10000,Sao Paulo,SP
+c2775,b808,10002,Rio de Janeiro,RJ
+c2776,b37,10002,Rio de Janeiro,RJ
+c2777,b1566,10003,Curitiba,PR
+c2778,b234,10003,Curitiba,PR
+c2779,b1847,10003,Curitiba,PR
+c2780,b1308,10003,Curitiba,PR
+c2781,b879,10000,Sao Paulo,SP
+c2782,b847,10003,Curitiba,PR
+c2783,b1904,10001,Salvador,BA
+c2784,b395,10001,Salvador,BA
+c2785,b1889,10003,Curitiba,PR
+c2786,b105,10002,Rio de Janeiro,RJ
+c2787,b488,10001,Salvador,BA
+c2788,b1347,10002,Rio de Janeiro,RJ
+c2789,b1854,10003,Curitiba,PR
+c2790,b316,10003,Curitiba,PR
+c2791,b1494,10002,Rio de Janeiro,RJ
+c2792,b99,10001,Salvador,BA
+c2793,b694,10002,Rio de Janeiro,RJ
+c2794,b14,10000,Sao Paulo,SP
+c2795,b1764,10002,Rio de Janeiro,RJ
+c2796,b884,10000,Sao Paulo,SP
+c2797,b860,10003,Curitiba,PR
+c2798,b1803,10001,Salvador,BA
+c2799,b297,10000,Sao Paulo,SP
+c2800,b920,10000,Sao Paulo,SP
+c2801,b1289,10003,Curitiba,PR
+c2802,b257,10003,Curitiba,PR
+c2803,b1346,10000,Sao Paulo,SP
+c2804,b1250,10003,Curitiba,PR
+c2805,b503,10000,Sao Paulo,SP
+c2806,b1660,10000,Sao Paulo,SP
+c2807,b1318,10000,Sao Paulo,SP
+c2808,b1198,10000,Sao Paulo,SP
+c2809,b128,10001,Salvador,BA
+c2810,b452,10000,Sao Paulo,SP
+c2811,b1498,10001,Salvador,BA
+c2812,b1140,10003,Curitiba,PR
+c2813,b181,10003,Curitiba,PR
+c2814,b616,10001,Salvador,BA
+c2815,b537,10003,Curitiba,PR
+c2816,b1284,10000,Sao Paulo,SP
+c2817,b1516,10003,Curitiba,PR
+c2818,b701,10000,Sao Paulo,SP
+c2819,b438,10001,Salvador,BA
+c2820,b53,10003,Curitiba,PR
+c2821,b924,10001,Salvador,BA
+c2822,b326,10002,Rio de Janeiro,RJ
+c2823,b702,10000,Sao Paulo,SP
+c2824,b1522,10003,Curitiba,PR
+c2825,b1870,10000,Sao Paulo,SP
+c2826,b404,10001,Salvador,BA
+c2827,b661,10000,Sao Paulo,SP
+c2828,b1329,10001,Salvador,BA
+c2829,b1627,10001,Salvador,BA
+c2830,b397,10003,Curitiba,PR
+c2831,b692,10001,Salvador,BA
+c2832,b1959,10003,Curitiba,PR
+c2833,b164,10001,Salvador,BA
+c2834,b1827,10003,Curitiba,PR
+c2835,b847,10000,Sao Paulo,SP
+c2836,b686,10003,Curitiba,PR
+c2837,b297,10002,Rio de Janeiro,RJ
+c2838,b873,10003,Curitiba,PR
+c2839,b1797,10000,Sao Paulo,SP
+c2840,b1526,10003,Curitiba,PR
+c2841,b1352,10003,Curitiba,PR
+c2842,b582,10002,Rio de Janeiro,RJ
+c2843,b886,10000,Sao Paulo,SP
+c2844,b1649,10003,Curitiba,PR
+c2845,b821,10002,Rio de Janeiro,RJ
+c2846,b1430,10003,Curitiba,PR
+c2847,b1927,10001,Salvador,BA
+c2848,b606,10000,Sao Paulo,SP
+c2849,b1835,10000,Sao Paulo,SP
+c2850,b1926,10003,Curitiba,PR
+c2851,b878,10002,Rio de Janeiro,RJ
+c2852,b625,10001,Salvador,BA
+c2853,b167,10003,Curitiba,PR
+c2854,b1714,10003,Curitiba,PR
+c2855,b1902,10002,Rio de Janeiro,RJ
+c2856,b507,10000,Sao Paulo,SP
+c2857,b58,10000,Sao Paulo,SP
+c2858,b483,10001,Salvador,BA
+c2859,b999,10000,Sao Paulo,SP
+c2860,b606,10002,Rio de Janeiro,RJ
+c2861,b1671,10003,Curitiba,PR
+c2862,b426,10002,Rio de Janeiro,RJ
+c2863,b829,10002,Rio de Janeiro,RJ
+c2864,b1342,10002,Rio de Janeiro,RJ
+c2865,b1147,10002,Rio de Janeiro,RJ
+c2866,b774,10003,Curitiba,PR
+c2867,b524,10003,Curitiba,PR
+c2868,b406,10001,Salvador,BA
+c2869,b247,10000,Sao Paulo,SP
+c2870,b949,10002,Rio de Janeiro,RJ
+c2871,b1033,10000,Sao Paulo,SP
+c2872,b1096,10001,Salvador,BA
+c2873,b837,10002,Rio de Janeiro,RJ
+c2874,b185,10001,Salvador,BA
+c2875,b1567,10000,Sao Paulo,SP
+c2876,b338,10003,Curitiba,PR
+c2877,b13,10001,Salvador,BA
+c2878,b1426,10000,Sao Paulo,SP
+c2879,b1316,10002,Rio de Janeiro,RJ
+c2880,b491,10002,Rio de Janeiro,RJ
+c2881,b1418,10003,Curitiba,PR
+c2882,b1059,10000,Sao Paulo,SP
+c2883,b92,10001,Salvador,BA
+c2884,b1587,10003,Curitiba,PR
+c2885,b1944,10001,Salvador,BA
+c2886,b844,10002,Rio de Janeiro,RJ
+c2887,b51,10000,Sao Paulo,SP
+c2888,b1141,10003,Curitiba,PR
+c2889,b1799,10002,Rio de Janeiro,RJ
+c2890,b1251,10002,Rio de Janeiro,RJ
+c2891,b1036,10000,Sao Paulo,SP
+c2892,b458,10001,Salvador,BA
+c2893,b805,10003,Curitiba,PR
+c2894,b1557,10003,Curitiba,PR
+c2895,b1032,10002,Rio de Janeiro,RJ
+c2896,b1740,10002,Rio de Janeiro,RJ
+c2897,b805,10000,Sao Paulo,SP
+c2898,b1902,10000,Sao Paulo,SP
+c2899,b1852,10002,Rio de Janeiro,RJ
+c2900,b1539,10002,Rio de Janeiro,RJ
+c2901,b566,10000,Sao Paulo,SP
+c2902,b239,10001,Salvador,BA
+c2903,b27,10003,Curitiba,PR
+c2904,b1450,10000,Sao Paulo,SP
+c2905,b410,10003,Curitiba,PR
+c2906,b252,10001,Salvador,BA
+c2907,b1295,10003,Curitiba,PR
+c2908,b1079,10002,Rio de Janeiro,RJ
+c2909,b733,10000,Sao Paulo,SP
+c2910,b1732,10003,Curitiba,PR
+c2911,b1634,10000,Sao Paulo,SP
+c2912,b1954,10002,Rio de Janeiro,RJ
+c2913,b1079,10000,Sao Paulo,SP
+c2914,b768,10001,Salvador,BA
+c2915,b288,10001,Salvador,BA
+c2916,b733,10000,Sao Paulo,SP
+c2917,b1459,10002,Rio de Janeiro,RJ
+c2918,b975,10003,Curitiba,PR
+c2919,b683,10000,Sao Paulo,SP
+c2920,b1236,10002,Rio de Janeiro,RJ
+c2921,b1285,10003,Curitiba,PR
+c2922,b1521,10000,Sao Paulo,SP
+c2923,b1917,10002,Rio de Janeiro,RJ
+c2924,b1887,10003,Curitiba,PR
+c2925,b1342,10002,Rio de Janeiro,RJ
+c2926,b1568,10001,Salvador,BA
+c2927,b77,10003,Curitiba,PR
+c2928,b20,10002,Rio de Janeiro,RJ
+c2929,b1911,10002,Rio de Janeiro,RJ
+c2930,b190,10001,Salvador,BA
+c2931,b128,10002,Rio de Janeiro,RJ
+c2932,b822,10002,Rio de Janeiro,RJ
+c2933,b178,10000,Sao Paulo,SP
+c2934,b1705,10002,Rio de Janeiro,RJ
+c2935,b1616,10003,Curitiba,PR
+c2936,b1753,10001,Salvador,BA
+c2937,b520,10001,Salvador,BA
+c2938,b1044,10003,Curitiba,PR
+c2939,b79,10000,Sao Paulo,SP
+c2940,b123,10002,Rio de Janeiro,RJ
+c2941,b123,10000,Sao Paulo,SP
+c2942,b525,10000,Sao Paulo,SP
+c2943,b1901,10003,Curitiba,PR
+c2944,b1179,10003,Curitiba,PR
+c2945,b760,10003,Curitiba,PR
+c2946,b1642,10001,Salvador,BA
+c2947,b294,10002,Rio de Janeiro,RJ
+c2948,b1021,10002,Rio de Janeiro,RJ
+c2949,b1754,10003,Curitiba,PR
+c2950,b64,10001,Salvador,BA
+c2951,b1921,10001,Salvador,BA
+c2952,b999,10003,Curitiba,PR
+c2953,b1631,10003,Curitiba,PR
+c2954,b1926,10000,Sao Paulo,SP
+c2955,b266,10002,Rio de Janeiro,RJ
+c2956,b1598,10000,Sao Paulo,SP
+c2957,b332,10003,Curitiba,PR
+c2958,b892,10002,Rio de Janeiro,RJ
+c2959,b1849,10002,Rio de Janeiro,RJ
+c2960,b452,10001,Salvador,BA
+c2961,b1506,10002,Rio de Janeiro,RJ
+c2962,b1350,10001,Salvador,BA
+c2963,b115,10003,Curitiba,PR
+c2964,b1438,10001,Salvador,BA
+c2965,b121,10001,Salvador,BA
+c2966,b653,10003,Curitiba,PR
+c2967,b1584,10001,Salvador,BA
+c2968,b1608,10003,Curitiba,PR
+c2969,b779,10002,Rio de Janeiro,RJ
+c2970,b973,10003,Curitiba,PR
+c2971,b497,10002,Rio de Janeiro,RJ
+c2972,b1604,10001,Salvador,BA
+c2973,b466,10003,Curitiba,PR
+c2974,b966,10000,Sao Paulo,SP
+c2975,b549,10001,Salvador,BA
+c2976,b488,10001,Salvador,BA
+c2977,b681,10002,Rio de Janeiro,RJ
+c2978,b153,10003,Curitiba,PR
+c2979,b7,10002,Rio de Janeiro,RJ
+c2980,b299,10001,Salvador,BA
+c2981,b275,10000,Sao Paulo,SP
+c2982,b1384,10001,Salvador,BA
+c2983,b1137,10001,Salvador,BA
+c2984,b835,10001,Salvador,BA
+c2985,b1600,10003,Curitiba,PR
+c2986,b100,10003,Curitiba,PR
+c2987,b843,10000,Sao Paulo,SP
+c2988,b1117,10002,Rio de Janeiro,RJ
+c2989,b926,10002,Rio de Janeiro,RJ
+c2990,b1237,10003,Curitiba,PR
+c2991,b831,10003,Curitiba,PR
+c2992,b173,10001,Salvador,BA
+c2993,b1359,10001,Salvador,BA
+c2994,b278,10001,Salvador,BA
+c2995,b1593,10002,Rio de Janeiro,RJ
+c2996,b1138,10003,Curitiba,PR
+c2997,b1303,10000,Sao Paulo,SP
+c2998,b1249,10002,Rio de Janeiro,RJ
+c2999,b464,10002,Rio de Janeiro,RJ
+c3000,b412,10000,Sao Paulo,SP
+c3001,b1735,10000,Sao Paulo,SP
+c3002,b1881,10002,Rio de Janeiro,RJ
+c3003,b316,10003,Curitiba,PR
+c3004,b1380,10001,Salvador,BA
+c3005,b846,10003,Curitiba,PR
+c3006,b1671,10001,Salvador,BA
+c3007,b1851,10003,Curitiba,PR
+c3008,b1801,10000,Sao Paulo,SP
+c3009,b1523,10001,Salvador,BA
+c3010,b495,10000,Sao Paulo,SP
+c3011,b1370,10001,Salvador,BA
+c3012,b1235,10002,Rio de Janeiro,RJ
+c3013,b1101,10000,Sao Paulo,SP
+c3014,b434,10002,Rio de Janeiro,RJ
+c3015,b985,10002,Rio de Janeiro,RJ
+c3016,b522,10003,Curitiba,PR
+c3017,b1765,10002,Rio de Janeiro,RJ
+c3018,b856,10002,Rio de Janeiro,RJ
+c3019,b329,10003,Curitiba,PR
+c3020,b781,10000,Sao Paulo,SP
+c3021,b207,10003,Curitiba,PR
+c3022,b809,10000,Sao Paulo,SP
+c3023,b534,10003,Curitiba,PR
+c3024,b1769,10001,Salvador,BA
+c3025,b1430,10001,Salvador,BA
+c3026,b1704,10000,Sao Paulo,SP
+c3027,b1046,10001,Salvador,BA
+c3028,b504,10003,Curitiba,PR
+c3029,b1011,10000,Sao Paulo,SP
+c3030,b27,10001,Salvador,BA
+c3031,b1257,10000,Sao Paulo,SP
+c3032,b87,10002,Rio de Janeiro,RJ
+c3033,b395,10001,Salvador,BA
+c3034,b1303,10003,Curitiba,PR
+c3035,b1578,10001,Salvador,BA
+c3036,b98,10002,Rio de Janeiro,RJ
+c3037,b1980,10001,Salvador,BA
+c3038,b1574,10001,Salvador,BA
+c3039,b1656,10003,Curitiba,PR
+c3040,b25,10000,Sao Paulo,SP
+c3041,b1062,10002,Rio de Janeiro,RJ
+c3042,b119,10002,Rio de Janeiro,RJ
+c3043,b1503,10003,Curitiba,PR
+c3044,b1637,10000,Sao Paulo,SP
+c3045,b513,10002,Rio de Janeiro,RJ
+c3046,b879,10003,Curitiba,PR
+c3047,b251,10001,Salvador,BA
+c3048,b181,10001,Salvador,BA
+c3049,b1264,10002,Rio de Janeiro,RJ
+c3050,b1111,10001,Salvador,BA
+c3051,b884,10002,Rio de Janeiro,RJ
+c3052,b630,10001,Salvador,BA
+c3053,b94,10001,Salvador,BA
+c3054,b1693,10000,Sao Paulo,SP
+c3055,b164,10001,Salvador,BA
+c3056,b779,10002,Rio de Janeiro,RJ
+c3057,b1763,10000,Sao Paulo,SP
+c3058,b1527,10000,Sao Paulo,SP
+c3059,b1018,10003,Curitiba,PR
+c3060,b516,10003,Curitiba,PR
+c3061,b1045,10002,Rio de Janeiro,RJ
+c3062,b972,10002,Rio de Janeiro,RJ
+c3063,b1504,10002,Rio de Janeiro,RJ
+c3064,b448,10003,Curitiba,PR
+c3065,b362,10002,Rio de Janeiro,RJ
+c3066,b1875,10000,Sao Paulo,SP
+c3067,b1632,10002,Rio de Janeiro,RJ
+c3068,b1421,10000,Sao Paulo,SP
+c3069,b184,10003,Curitiba,PR
+c3070,b780,10001,Salvador,BA
+c3071,b1894,10000,Sao Paulo,SP
+c3072,b312,10002,Rio de Janeiro,RJ
+c3073,b1649,10000,Sao Paulo,SP
+c3074,b879,10002,Rio de Janeiro,RJ
+c3075,b1742,10003,Curitiba,PR
+c3076,b1332,10002,Rio de Janeiro,RJ
+c3077,b15,10003,Curitiba,PR
+c3078,b1066,10003,Curitiba,PR
+c3079,b1932,10001,Salvador,BA
+c3080,b1780,10001,Salvador,BA
+c3081,b914,10003,Curitiba,PR
+c3082,b1895,10000,Sao Paulo,SP
+c3083,b1407,10003,Curitiba,PR
+c3084,b1069,10003,Curitiba,PR
+c3085,b1226,10001,Salvador,BA
+c3086,b16,10003,Curitiba,PR
+c3087,b1624,10002,Rio de Janeiro,RJ
+c3088,b1692,10001,Salvador,BA
+c3089,b607,10000,Sao Paulo,SP
+c3090,b956,10000,Sao Paulo,SP
+c3091,b393,10003,Curitiba,PR
+c3092,b1636,10000,Sao Paulo,SP
+c3093,b183,10000,Sao Paulo,SP
+c3094,b1227,10002,Rio de Janeiro,RJ
+c3095,b668,10001,Salvador,BA
+c3096,b1059,10002,Rio de Janeiro,RJ
+c3097,b1412,10002,Rio de Janeiro,RJ
+c3098,b1343,10003,Curitiba,PR
+c3099,b1336,10001,Salvador,BA
+c3100,b822,10001,Salvador,BA
+c3101,b1979,10003,Curitiba,PR
+c3102,b1114,10000,Sao Paulo,SP
+c3103,b350,10003,Curitiba,PR
+c3104,b1793,10001,Salvador,BA
+c3105,b303,10002,Rio de Janeiro,RJ
+c3106,b1907,10002,Rio de Janeiro,RJ
+c3107,b423,10000,Sao Paulo,SP
+c3108,b649,10002,Rio de Janeiro,RJ
+c3109,b96,10001,Salvador,BA
+c3110,b287,10003,Curitiba,PR
+c3111,b913,10002,Rio de Janeiro,RJ
+c3112,b22,10002,Rio de Janeiro,RJ
+c3113,b830,10003,Curitiba,PR
+c3114,b1955,10001,Salvador,BA
+c3115,b270,10002,Rio de Janeiro,RJ
+c3116,b382,10001,Salvador,BA
+c3117,b951,10002,Rio de Janeiro,RJ
+c3118,b1679,10000,Sao Paulo,SP
+c3119,b59,10000,Sao Paulo,SP
+c3120,b349,10000,Sao Paulo,SP
+c3121,b1234,10002,Rio de Janeiro,RJ
+c3122,b1639,10001,Salvador,BA
+c3123,b1786,10001,Salvador,BA
+c3124,b815,10001,Salvador,BA
+c3125,b1832,10001,Salvador,BA
+c3126,b1963,10003,Curitiba,PR
+c3127,b1250,10000,Sao Paulo,SP
+c3128,b312,10003,Curitiba,PR
+c3129,b821,10003,Curitiba,PR
+c3130,b1313,10003,Curitiba,PR
+c3131,b608,10003,Curitiba,PR
+c3132,b204,10000,Sao Paulo,SP
+c3133,b1248,10003,Curitiba,PR
+c3134,b1617,10001,Salvador,BA
+c3135,b1053,10003,Curitiba,PR
+c3136,b1137,10001,Salvador,BA
+c3137,b985,10002,Rio de Janeiro,RJ
+c3138,b702,10003,Curitiba,PR
+c3139,b1101,10002,Rio de Janeiro,RJ
+c3140,b1053,10000,Sao Paulo,SP
+c3141,b104,10000,Sao Paulo,SP
+c3142,b1668,10000,Sao Paulo,SP
+c3143,b1130,10000,Sao Paulo,SP
+c3144,b568,10002,Rio de Janeiro,RJ
+c3145,b759,10001,Salvador,BA
+c3146,b1682,10001,Salvador,BA
+c3147,b778,10000,Sao Paulo,SP
+c3148,b1764,10003,Curitiba,PR
+c3149,b515,10000,Sao Paulo,SP
+c3150,b869,10002,Rio de Janeiro,RJ
+c3151,b1198,10001,Salvador,BA
+c3152,b1574,10000,Sao Paulo,SP
+c3153,b1923,10003,Curitiba,PR
+c3154,b43,10000,Sao Paulo,SP
+c3155,b1629,10000,Sao Paulo,SP
+c3156,b549,10003,Curitiba,PR
+c3157,b1586,10000,Sao Paulo,SP
+c3158,b140,10002,Rio de Janeiro,RJ
+c3159,b36,10001,Salvador,BA
+c3160,b1266,10002,Rio de Janeiro,RJ
+c3161,b45,10001,Salvador,BA
+c3162,b526,10003,Curitiba,PR
+c3163,b749,10003,Curitiba,PR
+c3164,b75,10003,Curitiba,PR
+c3165,b236,10002,Rio de Janeiro,RJ
+c3166,b734,10003,Curitiba,PR
+c3167,b530,10002,Rio de Janeiro,RJ
+c3168,b906,10001,Salvador,BA
+c3169,b921,10003,Curitiba,PR
+c3170,b1068,10000,Sao Paulo,SP
+c3171,b1209,10002,Rio de Janeiro,RJ
+c3172,b243,10001,Salvador,BA
+c3173,b1263,10002,Rio de Janeiro,RJ
+c3174,b1283,10000,Sao Paulo,SP
+c3175,b1341,10003,Curitiba,PR
+c3176,b177,10000,Sao Paulo,SP
+c3177,b1791,10002,Rio de Janeiro,RJ
+c3178,b1952,10000,Sao Paulo,SP
+c3179,b1949,10001,Salvador,BA
+c3180,b912,10002,Rio de Janeiro,RJ
+c3181,b462,10000,Sao Paulo,SP
+c3182,b1002,10001,Salvador,BA
+c3183,b1119,10000,Sao Paulo,SP
+c3184,b745,10001,Salvador,BA
+c3185,b1472,10000,Sao Paulo,SP
+c3186,b597,10001,Salvador,BA
+c3187,b15,10001,Salvador,BA
+c3188,b634,10000,Sao Paulo,SP
+c3189,b1263,10000,Sao Paulo,SP
+c3190,b880,10002,Rio de Janeiro,RJ
+c3191,b324,10001,Salvador,BA
+c3192,b511,10002,Rio de Janeiro,RJ
+c3193,b1033,10001,Salvador,BA
+c3194,b1658,10001,Salvador,BA
+c3195,b1237,10001,Salvador,BA
+c3196,b202,10001,Salvador,BA
+c3197,b1553,10002,Rio de Janeiro,RJ
+c3198,b621,10001,Salvador,BA
+c3199,b1777,10002,Rio de Janeiro,RJ

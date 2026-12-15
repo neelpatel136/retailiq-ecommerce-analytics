@@ -1,0 +1,15 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.terraform/
+*.tfstate*
+*.tfvars
+data/raw/*.csv
+*.zip
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+
+.retailiq-python/
+tools/uv.exe

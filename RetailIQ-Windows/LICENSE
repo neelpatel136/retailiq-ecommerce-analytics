@@ -1,0 +1,8 @@
+RetailIQ is provided for non-commercial educational use under CC BY-NC-SA 4.0.
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+Olist Brazilian E-Commerce Public Dataset by Olist, adapted from
+https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+Original dataset licensed CC BY-NC-SA 4.0. Changes include cleaning, joins,
+category translations, order aggregation, modelling and visual summaries.
+Redistribute adaptations with attribution, changes and the same terms.
+Demo data was generated separately. Third-party software retains its own licenses.

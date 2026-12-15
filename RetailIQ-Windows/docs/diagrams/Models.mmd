@@ -1,0 +1,6 @@
+flowchart TD
+  n0["History"] --> n1["Time split"]
+  n1["Time split"] --> n2["Train"]
+  n2["Train"] --> n3["Predict"]
+  n3["Predict"] --> n4["Holdout score"]
+  n4["Holdout score"] --> n5["Compare baseline"]

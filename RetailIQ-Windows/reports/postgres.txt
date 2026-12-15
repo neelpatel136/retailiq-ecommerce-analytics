@@ -1,0 +1,11 @@
+waiting for server to start.... done
+server started
+(datetime.datetime(2026, 12, 14, 12, 59, 21, 908909, tzinfo=datetime.timezone.utc), 'demo', 3031, Decimal('297565.00'))
+Executed 50 queries
+(datetime.datetime(2026, 12, 14, 12, 59, 22, 892539, tzinfo=datetime.timezone.utc), 'olist', 96478, Decimal('13221498.11'))
+Executed 50 queries
+(datetime.datetime(2026, 12, 14, 12, 59, 37, 228491, tzinfo=datetime.timezone.utc), 'olist', 96478, Decimal('13221498.11'))
+Executed 50 queries
+('2018-06', '2018-07', Decimal('11875.60'), Decimal('8421.8185932120019680'), Decimal('3453.7814067879979581'))
+waiting for server to shut down.... done
+server stopped

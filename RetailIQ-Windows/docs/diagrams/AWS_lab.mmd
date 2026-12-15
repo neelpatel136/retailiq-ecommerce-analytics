@@ -1,0 +1,6 @@
+flowchart TD
+  n0["Local Parquet"] --> n1["Private S3"]
+  n1["Private S3"] --> n2["Athena"]
+  n3["Glue catalog"] --> n2["Athena"]
+  n2["Athena"] --> n4["Query results"]
+  n2["Athena"] --> n5["CloudWatch"]

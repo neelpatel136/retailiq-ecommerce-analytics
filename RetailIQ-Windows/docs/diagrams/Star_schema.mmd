@@ -1,0 +1,10 @@
+flowchart TD
+  n0["Date"] --> n1["Orders"]
+  n2["Buyer"] --> n1["Orders"]
+  n3["Geography"] --> n1["Orders"]
+  n1["Orders"] --> n4["Item lines"]
+  n5["Category"] --> n6["Product"]
+  n6["Product"] --> n4["Item lines"]
+  n7["Seller"] --> n4["Item lines"]
+  n1["Orders"] --> n8["Payments"]
+  n9["Method"] --> n8["Payments"]

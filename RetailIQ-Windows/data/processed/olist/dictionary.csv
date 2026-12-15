@@ -1,0 +1,53 @@
+source,field,type,missing,missing_pct,label
+orders,order_id,object,0,0.0,order id
+orders,customer_id,object,0,0.0,customer id
+orders,order_status,object,0,0.0,order status
+orders,order_purchase_timestamp,datetime64[ns],0,0.0,order purchase timestamp
+orders,order_approved_at,datetime64[ns],160,0.16,order approved at
+orders,order_delivered_carrier_date,datetime64[ns],1783,1.79,order delivered carrier date
+orders,order_delivered_customer_date,datetime64[ns],2965,2.98,order delivered customer date
+orders,order_estimated_delivery_date,datetime64[ns],0,0.0,order estimated delivery date
+customers,customer_id,object,0,0.0,customer id
+customers,customer_unique_id,object,0,0.0,customer unique id
+customers,customer_zip_code_prefix,object,0,0.0,customer zip code prefix
+customers,customer_city,object,0,0.0,customer city
+customers,customer_state,object,0,0.0,customer state
+order_items,order_id,object,0,0.0,order id
+order_items,order_item_id,int64,0,0.0,order item id
+order_items,product_id,object,0,0.0,product id
+order_items,seller_id,object,0,0.0,seller id
+order_items,shipping_limit_date,datetime64[ns],0,0.0,shipping limit date
+order_items,price,float64,0,0.0,price
+order_items,freight_value,float64,0,0.0,freight value
+order_payments,order_id,object,0,0.0,order id
+order_payments,payment_sequential,int64,0,0.0,payment sequential
+order_payments,payment_type,object,0,0.0,payment type
+order_payments,payment_installments,int64,0,0.0,payment installments
+order_payments,payment_value,float64,0,0.0,payment value
+order_reviews,review_id,object,0,0.0,review id
+order_reviews,order_id,object,0,0.0,order id
+order_reviews,review_score,int64,0,0.0,review score
+order_reviews,review_comment_title,object,87656,88.34,review comment title
+order_reviews,review_comment_message,object,58247,58.7,review comment message
+order_reviews,review_creation_date,datetime64[ns],0,0.0,review creation date
+order_reviews,review_answer_timestamp,datetime64[ns],0,0.0,review answer timestamp
+products,product_id,object,0,0.0,product id
+products,product_category_name,object,610,1.85,product category name
+products,product_name_lenght,float64,610,1.85,product name lenght
+products,product_description_lenght,float64,610,1.85,product description lenght
+products,product_photos_qty,float64,610,1.85,product photos qty
+products,product_weight_g,float64,2,0.01,product weight g
+products,product_length_cm,float64,2,0.01,product length cm
+products,product_height_cm,float64,2,0.01,product height cm
+products,product_width_cm,float64,2,0.01,product width cm
+sellers,seller_id,object,0,0.0,seller id
+sellers,seller_zip_code_prefix,object,0,0.0,seller zip code prefix
+sellers,seller_city,object,0,0.0,seller city
+sellers,seller_state,object,0,0.0,seller state
+geolocation,geolocation_zip_code_prefix,object,0,0.0,geolocation zip code prefix
+geolocation,geolocation_lat,float64,0,0.0,geolocation lat
+geolocation,geolocation_lng,float64,0,0.0,geolocation lng
+geolocation,geolocation_city,object,0,0.0,geolocation city
+geolocation,geolocation_state,object,0,0.0,geolocation state
+translation,product_category_name,object,0,0.0,product category name
+translation,product_category_name_english,object,0,0.0,product category name english

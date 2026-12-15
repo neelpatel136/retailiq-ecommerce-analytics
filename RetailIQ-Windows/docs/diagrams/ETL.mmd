@@ -1,0 +1,7 @@
+flowchart TD
+  n0["Nine files"] --> n1["Schema check"]
+  n1["Schema check"] --> n2["Clean keys"]
+  n2["Clean keys"] --> n3["Quarantine"]
+  n2["Clean keys"] --> n4["Join totals"]
+  n4["Join totals"] --> n5["Reconcile"]
+  n5["Reconcile"] --> n6["Snapshot"]

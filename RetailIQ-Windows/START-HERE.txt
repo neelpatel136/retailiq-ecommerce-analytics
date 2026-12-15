@@ -1,0 +1,22 @@
+RetailIQ for Windows (64-bit)
+Getting started
+1. Extract the entire ZIP file into a new folder. Running the application directly from the ZIP may cause errors.
+2. Open the RetailIQ-Windows folder and double-click Start.bat.
+3. If prompted, press Y to download Python 3.12. Keep your internet connection active during setup.
+4. Leave the terminal open while using RetailIQ. If your browser doesn't open automatically, visit http://localhost:8501.
+Offline access
+Open RetailIQ-Quickview.html in your browser to explore the dashboard without installing Python or connecting to the internet.
+Gujrlish
+ZIP file ne nava folder ma extract karo. RetailIQ-Windows folder kholo ane Start.bat par double-click karo.
+
+Jo Python download karvanu puche, to Y dabavo. Pehli vaar setup mate internet jaruri chhe. Dashboard vaparta hoy tya sudhi terminal khullu rakhjo.
+Troubleshooting
+Python download fails
+
+Download and install Python 3.12 for Windows (64-bit), then run Start.bat again.
+
+Setup failed during a previous attempt
+
+Close RetailIQ, rename the .venv folder to .venv-old and run Start.bat again.
+
+For database setup and data analysis instructions, see README.md.
