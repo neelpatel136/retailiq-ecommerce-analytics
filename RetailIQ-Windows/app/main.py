@@ -5,7 +5,8 @@ import streamlit as st
 import plotly.express as px
 import plotly.graph_objects as go
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+PROJECT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(PROJECT))
 from src.metrics import compare, export
 from src.pipeline import rfm, cohort
 
@@ -56,8 +57,8 @@ with st.sidebar:
     )
     page = st.radio("Workspaces", pages, label_visibility="collapsed")
     st.caption("BRL  ·  Purchase dates\n\nCC BY-NC-SA 4.0  /  Olist")
-path = Path("data/processed") / mode
-models = Path("models") / mode
+path = PROJECT / "data" / "processed" / mode
+models = PROJECT / "models" / mode
 if not (path / "run.json").exists():
     st.info(
         "Choose Synthetic demo, or import the CSV files using the steps in README.md."
@@ -270,7 +271,7 @@ if j == 0:
     )
     with st.expander("Reproduce this comparison in PostgreSQL"):
         sql = (
-            Path("sql/comparison.sql")
+            (PROJECT / "sql" / "comparison.sql")
             .read_text()
             .replace(
                 "a.month<b.month", "a.month='" + left + "' AND b.month='" + right + "'"
